@@ -1,0 +1,274 @@
+:root {
+  --bg: #fbfcf8;
+  --bar-bg: #e8ece6;
+  --bar-border: #8f9a8a;
+  --fg: #0f1111;
+  --muted: #4f5853;
+  --accent: #69783d;
+  --accent-hover: #4f5f2a;
+  --selection-bg: var(--accent);
+  --selection-fg: #ffffff;
+
+  --font-body: system-ui;
+
+  --maxw: 818px;
+  --lh: 1.65;
+  --nav-height: 41px;
+  --footer-height: 40px;
+  --side-padding: 1.5rem;
+  --banner-h: 96px;
+  --banner-offset: -20px;
+  --profile-pic: 81px;
+  --line: 1px;
+  --figure-maxw: 300px;
+  --radius-sm: 5px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--banner-h) + var(--profile-pic) / 0.64 + var(--nav-height));
+}
+
+body {
+  position: relative;
+  margin: 0;
+  padding-bottom: var(--footer-height);
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-body);
+  line-height: var(--lh);
+}
+
+body::before,
+body::after {
+  content: "";
+  position: fixed;
+  inset-block: 0;
+  z-index: 0;
+  width: var(--line);
+  background: var(--bar-border);
+}
+
+body::before {
+  left: max(0px, calc(50% - var(--maxw) / 2 - var(--line)));
+}
+
+body::after {
+  right: max(0px, calc(50% - var(--maxw) / 2 - var(--line)));
+}
+
+::selection {
+  background: var(--selection-bg);
+  color: var(--selection-fg);
+}
+
+.container,
+footer {
+  box-sizing: border-box;
+}
+
+.container {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 0 var(--side-padding);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+nav a.active {
+  color: var(--accent-hover);
+}
+
+.header-container {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.banner {
+  position: relative;
+  max-width: 100%;
+  height: var(--banner-h);
+  margin: 0 auto;
+  overflow: hidden;
+  background: none;
+}
+
+.banner::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: var(--maxw);
+  transform: translateX(-50%);
+  background: url("../style/banner.jpg") no-repeat 100% 40% / cover;
+  filter: brightness(0.8) contrast(0.9);
+}
+
+.profile-row,
+nav {
+  width: 100%;
+  max-width: var(--maxw);
+  margin: 0 auto;
+  background: var(--bar-bg);
+  border-top: var(--line) solid var(--bar-bg);
+  border-bottom: var(--line) solid var(--bar-bg);
+}
+
+.profile-pic {
+  position: absolute;
+  top: calc(var(--banner-h) - var(--profile-pic) / 2);
+  z-index: 1002;
+  width: var(--profile-pic);
+  height: var(--profile-pic);
+  border: var(--line) solid var(--bar-border);
+  border-radius: 50%;
+  background: var(--bar-border);
+  object-fit: cover;
+  filter: saturate(85%) contrast(95%);
+}
+
+.profile-text h1 {
+  margin: 0.75rem 0 0.3rem;
+  font-size: 1.25rem;
+}
+
+.profile-text p {
+  margin: -0.35rem 0 0.35rem;
+  color: var(--muted);
+  font-size: 0.88rem;
+}
+
+.profile-text a {
+  font-size: 0.95rem;
+}
+
+nav {
+  border-bottom-color: var(--bar-border);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 0;
+  padding: 0.35rem 1rem;
+  overflow-x: auto;
+  list-style: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+nav a {
+  color: var(--muted);
+  transition: color 0.15s ease;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+main {
+  padding: 1.7rem 0 3.2rem;
+}
+
+section {
+  margin: 3rem 0;
+}
+
+h2,
+h3 {
+  margin: 0 0 0.8rem;
+  line-height: 1.25;
+}
+
+h2 {
+  margin-top: 3rem;
+  font-size: 1.35rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+}
+
+p,
+li {
+  font-size: 0.95rem;
+}
+
+li {
+  margin-bottom: 6pt;
+}
+
+.section-divider {
+  position: relative;
+  left: calc(-1 * var(--side-padding));
+  display: block;
+  width: calc(100% + 2 * var(--side-padding));
+  margin: 2rem 0;
+  border: 0;
+  border-top: var(--line) solid var(--bar-border);
+}
+
+.post-gallery {
+  margin-top: 25px;
+}
+
+.post-figure {
+  margin: 1px 0;
+  text-align: center;
+}
+
+.entry > .post-figure {
+  margin: 25px 0 15px;
+}
+
+.post-figure img {
+  display: block;
+  width: 100%;
+  max-width: var(--figure-maxw);
+  margin: 0 auto;
+  border-radius: var(--radius-sm);
+}
+
+.post-figure figcaption {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.footer-wrap {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  z-index: 1000;
+  width: var(--maxw);
+  transform: translateX(-50%);
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: var(--footer-height);
+  padding: 0.5rem 1rem;
+  border-top: var(--line) solid var(--bar-border);
+  background: var(--bar-bg);
+  color: var(--muted);
+  text-align: center;
+  font-size: 0.82rem;
+}
+
+@media (max-width: 818px) {
+  .banner,
+  .profile-row,
+  nav,
+  footer {
+    max-width: 100%;
+    margin: 0;
+  }
+}
