@@ -64,20 +64,22 @@
         <p>
           In
           <a href="https://doi.org/10.48550/arXiv.2605.16978">arXiv:2605.16978</a>,
-          we suggest an alternative. The idea is to stop asking for the globally optimal measurement and estimator, and instead ask for the best one available inside a subspace we choose in advance.
+          we suggest an alternative.
+          The idea is to stop asking for the globally optimal measurement and estimator, and instead ask for the best one available inside a subspace we choose in advance.
           This turns the optimisation into a convex quadratic problem, with the solution given by a finite-dimensional linear system.
           For Gaussian states, which are completely specified by a mean and a covariance matrix, every entry of this linear system follows from those two objects, so the whole construction remains analytic.
         </p>
 
         <p>
-          Of course, giving up global optimality raises the obvious question: how much do you lose? Here the answer has a nice geometric form.
+          Of course, giving up global optimality raises the obvious question: how much do you lose?
+          Here the answer has a nice geometric form.
           The subspace-optimal estimator-measurement pair is the projection of the global optimum onto the chosen subspace, and the extra loss you incur is exactly the squared distance between the two.
           You never have to construct the global optimum to find its projection.
         </p>
 
         <figure class="post-figure">
           <img src="2026-08-projection-framework.png" alt="Projection framework">
-          <figcaption>Projecting the global optimum onto a tractable subspace.</figcaption>
+          <figcaption>Projecting onto a tractable subspace.</figcaption>
         </figure>
 
         <p>
