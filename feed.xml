@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
     <title>Posterior thoughts</title>
     <link>https://www.posteriorthoughts.com/</link>
@@ -12,6 +12,106 @@
       <link>https://www.posteriorthoughts.com/2026/12-26/undisturbed-circles-at-the-2026-quantum-showcase.html</link>
       <guid>https://www.posteriorthoughts.com/2026/12-26/undisturbed-circles-at-the-2026-quantum-showcase.html</guid>
       <pubDate>Sat, 26 Dec 2026 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Torrejón de Ardoz, 26 December 2026</em>
+</p>
+<p>
+Last month I attended the 2026 Quantum Showcase in London.
+The trip from Exeter deserves an epic of its own; the event itself, at least an entry in this blog.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/showcase.jpg" alt="Crowded exhibition hall under a glass and steel roof, with stands from quantum technology companies and research groups." />
+<figcaption>At the Quantum Showcase, London, November 2026.</figcaption>
+</figure>
+<p>
+As this is not a LinkedIn post (although the spirit is there), some context is in order.
+I have worked in and around the UK’s National Quantum Technologies Programme ever since I moved here over a decade ago.
+My PhD fell under one of its original hubs, although I was funded by the South East Physics Network (SEPnet).
+</p>
+<p>
+For a place in the second quantum revolution, and for supporting my final formative years, I remain very grateful to both Sussex and SEPnet.
+For someone like me, the first in my (working-class) family at every stage of my journey, becoming a Doctor of Philosophy was transformative in a way that is not easy to convey.
+Beyond its immediate professional use, a doctorate is nowadays a powerful tool to build and protect a place in the world of ideas when there is no other way in&mdash;a world I discovered one book at a time and have long valued more for its substance than for its appearances.
+(Suffice it to say that, in the past, using my title sped up admin with UK estate agents, for all the wrong reasons.)
+</p>
+<p>
+As I also had to build a network from scratch, the hub meetings of that time proved invaluable in forging lasting connections and friendships.
+After years interacting and learning with teams in the UK, Spain, Germany, and Italy, I found my own research direction and, crucially, built collaborations with experimental colleagues.
+Today I continue this work from Exeter, within Quantum Control and Sensing, a consortium between the UK and Japan.
+</p>
+<p>
+So, when I arrived at this year’s Showcase, I was pleasantly surprised by the many familiar faces from academia and industry.
+I was there as a delegate from my institution, and some of my current collaborators, from Nottingham and elsewhere, were also around.
+I would be lying if I said that seeing several people from my Sussex days did not make me smile more than once.
+But there was little time for nostalgia.
+</p>
+<p>
+I noticed, once again, that computing continues to receive more attention than its close cousin, communications, or the more temperamental member of the family, sensing.
+There are surely sensible reasons for this.
+Yet, having seen the prototypes at the exhibition, building blocks for technologies ranging from brain scanners and biophysical applications to magnetometers, accelerometers and, one of my favourites, sensors tested aboard small satellites, I could not help taking some pride in what this field is accomplishing.
+Its societal impact may well be more tangible in the shorter term.
+But physics itself is also reaping clear rewards, for sound inference is essential to understanding nature, not only scientifically but also epistemologically.
+This last part I am much more invested in.
+</p>
+<p>
+The intellectual history behind these developments makes it all the more satisfying; trace the roots of modern quantum sensing, and one finds quantum optics, measurement theory, information theory, and even the foundations of quantum mechanics, not to mention probability theory, which underpins them all.
+</p>
+<p>
+Such an alliance between fundamental questions and applied research is, of course, nothing new.
+Archimedes might well have wondered what all the fuss was about.
+If Plutarch is to be believed, he much preferred the beautiful mathematical problems of his day.
+However, he also designed machines that gave the Romans epic trouble during the siege of Syracuse.
+The sack of the city, the story goes, found him absorbed in his diagrams and asking a Roman soldier not to disturb his circles.
+Today’s researchers can relate.
+It did not end well for him.
+</p>
+<p>
+For anyone who shares a fascination with Greek antiquity, I cannot resist recommending <em>The Sand-Reckoner</em>, by Bradshaw, a historical novel about Archimedes.
+I devoured it in the weeks before my <em>Selectividad</em> exams, roughly the Spanish equivalent of A-levels.
+</p>
+<figure>
+<div>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/sand-reckoner-cover.jpg" alt="Spanish edition of The Sand-Reckoner, El contador de arena" />
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/sand-reckoner-dedication.jpg" alt="Its handwritten dedication; the signature is blurred." />
+</div>
+<figcaption>My copy of <em>The Sand-Reckoner</em>, in Spanish. Dedication: ‘I hope you enjoy it… and that it deepens your desire to know. P.S.: It has been a pleasure to have you as a pupil!’</figcaption>
+</figure>
+<p>
+As I wandered from exhibitor to exhibitor, I realised that, perhaps not by design, though certainly not out of character, my research has come to follow a hybrid tradition.
+On the one hand, I have absorbed some of the British taste for putting our theories of nature to work, even though I remain with Feynman in believing that usefulness is not why we do physics.
+On the other, I advocate the foundational and mathematical perspective in which I was educated in Madrid.
+Deep down, I suppose I still carry the spirit of what the Spanish Baccalaureate was to me: an education intended to cultivate future citizens in the broadest sense.
+</p>
+<p>
+My path here was not without its stories, however.
+In keeping with the by-now infamous millennial timeline, the pandemic struck just as my research career was taking off&mdash;a wonderful sequel to the 2008 financial crisis that greeted my generation as we entered university and, in Spain at least, sent many of us on an ‘adventure abroad’.
+The sequence, together with other plot twists that not even Alonso Quijano would have dared to invent, has offered more than a few occasions to recall Archimedes and his circles.
+</p>
+<p>
+Thankfully, with the support of mentors in Madrid, Sussex, and Exeter at key moments, my results in quantum metrology and sensing have begun to take on a life of their own.
+My experimental collaborators in Nottingham put some of my
+<a href="https://doi.org/10.1103/PhysRevA.110.L030401">symmetry-informed protocols</a>
+to work in
+<a href="https://doi.org/10.1103/rq95-zq9r">adaptive atom-number estimation</a>
+earlier this year.
+And, independently, an experimental group in Kaiserslautern has used logarithmic errors for the
+<a href="https://doi.org/10.48550/arXiv.2611.27584">Bayesian thermometry of ultracold gases</a>.
+This kind of error is inspired by Jeffreys and Jaynes’s reasoning for scale parameters, which I first extended to loss functions in
+<a href="https://doi.org/10.1103/PhysRevLett.127.190402">a thermometry paper with colleagues</a>
+and later generalised to any
+<a href="https://doi.org/10.1088/2058-9565/aca04b">scale estimation</a>
+problem.
+Scientifically, I could hardly imagine a more satisfying outcome for a line of research that began in 2018 with
+<a href="https://doi.org/10.1088/2399-6528/aaa234">my first publication on Bayesian quantum inference</a>.
+</p>
+<p>
+I like to think that the boy from Torrejón who first set foot in Ciudad Universitaria for a maths competition more than twenty years ago would be pleased.
+For my part, I shall now return to my Bayesian protocols, which have so far remained undisturbed.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/cuentos-con-cuentas.jpg" alt="Title page of Cuentos con cuentas, by Miguel de Guzmán, with a handwritten dedication from a school mathematics department, 2004–05." />
+<figcaption>My copy of <em lang="es">Cuentos con cuentas</em>, by Guzmán: ‘As a memento of your participation in the Spring Mathematics Competition, and in recognition of your interest in learning and studying.’ (2004–05)</figcaption>
+</figure>]]></content:encoded>
     </item>
 
     <item>
@@ -19,6 +119,156 @@
       <link>https://www.posteriorthoughts.com/2026/12-21/un-94-no-era-suficiente.html</link>
       <guid>https://www.posteriorthoughts.com/2026/12-21/un-94-no-era-suficiente.html</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p><em>Exeter, 21 de diciembre de 2026</em></p>
+<p>
+<em>
+This is a short story inspired by the solar eclipse of 12 August 2026, which was visible from certain parts of Spain.
+I wrote the first draft that month.
+If you do not speak Spanish, you may translate it with your favourite large language model at your own peril.
+</em>
+</p>
+<p>
+Son las 19:50.
+Salgo del portal que tantas veces crucé de niño.
+Una bocanada de aire caliente me despierta del todo.
+Hace unas horas conducía hacia Bristol.
+Fue todo tan precipitado que solo pude viajar yo.
+</p>
+<p>
+Llevo algo parecido a un cristal de soldador en el bolsillo.
+No es la primera vez que miro al cielo.
+Los telescopios de la facultad nos enseñaban objetos a distancias difíciles de imaginar.
+Años después he cruzado media Europa para ver cómo la Luna se interpone delante del Sol.
+Un 94 % no era suficiente.
+</p>
+<p>
+Son las 20:05.
+Quería ver el eclipse desde el puente que lleva al Parque del Corredor.
+Había descubierto que el borde de la franja pasaba casi por detrás del pequeño piso familiar.
+Pero la policía no nos deja parar ahí.
+Decido entonces quedarme en «la cima», un terreno junto a la carretera donde pasábamos algunas noches en la época del instituto.
+Mis amigos bebían.
+Yo no.
+Hubo buenas historias.
+</p>
+<p>
+Hay más gente de la que pensaba.
+Un hombre ha traído un trípode con cámara y conversa con gente curiosa a su alrededor.
+Dos niñas se turnan unas gafas de cartón demasiado grandes para ellas.
+Alguien come pipas en una silla de playa.
+Yo tengo el móvil, un cuaderno de viaje y mi cristal de soldador.
+</p>
+<p>
+Son las 20:11.
+Examino el cristal durante un momento.
+El modelo parece correcto, así que lo sostengo frente a mis ojos.
+Lleva más de dos décadas guardado en una vieja caja con trastos de otra vida.
+Lo utilicé en el colegio para observar otro fenómeno solar.
+No recuerdo el año.
+Al Sol ya le falta un pequeño mordisco.
+</p>
+<p>
+Son las 20:21.
+El momento se acerca.
+Intento hacer una foto con el móvil a través del cristal.
+Otros hacen lo mismo con sus gafas.
+</p>
+<p>
+Son las 20:24.
+He conseguido una.
+Es terrible: una mancha luminosa, desenfocada y verdosa que probablemente nunca enseñaré a nadie.
+Hago un par más por si acaso.
+</p>
+<p>
+Son las 20:28.
+La luz empieza a cambiar.
+No sabría decir exactamente cómo.
+No parece de noche, pero tampoco de día.
+La gente habla menos.
+El poco viento que movía las ramas de los árboles se detiene.
+</p>
+<p>
+Son las 20:32.
+Es el momento.
+El Sol desaparece.
+</p>
+<p>
+La oscuridad dura apenas medio minuto, pero es suficiente para que algunos ahoguen un grito.
+Otros aplauden.
+Alguien intenta tomar una foto más.
+Yo levanto el móvil y luego lo bajo.
+Alzo la vista al cielo.
+Quiero recordar cómo era.
+</p>
+<p>
+Entiendo lo que está ocurriendo.
+Conozco la geometría y las órbitas.
+Sé por qué la totalidad solo puede observarse desde una estrecha franja de la Tierra y sé, incluso, a qué hora terminará.
+</p>
+<p>
+Durante unos segundos no importa.
+El Sol ha desaparecido.
+Si no supiera que va a volver, quizá yo también necesitaría inventar dioses, monstruos o presagios.
+</p>
+<p>
+Son las 20:33.
+La totalidad ha terminado.
+Algunos empiezan a marcharse.
+Otros siguen mirando hacia arriba.
+Resucita el murmullo.
+</p>
+<p>
+Son las 20:42.
+El Sol continúa su curso.
+Viejos amigos se cuelan en la pantalla del móvil desde lugares lejanos.
+Mi hermana envía fotos que sí han salido bien.
+</p>
+<p>
+Cerca, unos niños ríen mientras posan con sus padres.
+Una pareja se interesa por mi cristal.
+Acabamos hablando del revuelo de los días anteriores al eclipse.
+Por un momento, parece que estuviéramos en la Plaza Mayor conversando en fiestas.
+Nos turnamos para hacernos unas fotos.
+</p>
+<p>
+Son las 20:53.
+Intento una última fotografía.
+Sale algo mejor, aunque tampoco mucho.
+</p>
+<p>
+Son las 20:59.
+El Sol está ya cerca del horizonte.
+Los pocos que quedan recogen bolsas, botellas y sillas.
+Un par de personas apuran los últimos minutos.
+Las niñas de las gafas de cartón se marchan cogidas de la mano de alguien.
+Ya discuten sobre otra cosa.
+</p>
+<p>
+Son las 21:01.
+Miro por última vez.
+</p>
+<p>
+Termino mis anotaciones y cierro el cuaderno.
+Algo de tierra se ha mezclado con la tinta de los círculos con los que he ido dibujando el avance del eclipse.
+El cristal ha vuelto al bolsillo.
+</p>
+<p>
+Empiezo a bajar de «la cima».
+Me viene a la mente una conversación bajo el cielo estrellado de Madrid.
+Fue hace muchos años, justo a la vuelta de mi primer verano de carrera.
+Comentaba, recostado, que nada bajo la atmósfera podía tener tanta relevancia.
+</p>
+<p>
+No dejan de llegar mensajes que interrumpen mis pensamientos.
+Noto que la policía ha desaparecido del puente.
+La pareja ya no está.
+</p>
+<p>
+Camino hacia el bar de siempre.
+Aún llego a tiempo de cenar con los demás.
+Mañana el Sol saldrá otra vez, y yo volveré a coger un avión.
+Eso sí estaba calculado.
+</p>]]></content:encoded>
     </item>
 
     <item>
@@ -26,6 +276,89 @@
       <link>https://www.posteriorthoughts.com/2026/12-20/a-visit-to-my-desk-or-why-i-built-my-own-writing-toolkit.html</link>
       <guid>https://www.posteriorthoughts.com/2026/12-20/a-visit-to-my-desk-or-why-i-built-my-own-writing-toolkit.html</guid>
       <pubDate>Sun, 20 Dec 2026 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Exeter, 20 December 2026</em>
+</p>
+<p>
+People are sometimes surprised to learn that doing theoretical physics involves a good amount of writing.
+I do not enjoy everything I have to write, but I rather like that, from logical arguments and maths to programming and scientific storytelling, my work essentially consists of writing.
+If we were in ancient Greece, I would probably have invented a goddess of writing by now, with the permission of the Muses.
+</p>
+<p>
+Writing is, after all, an extension of our ability to think and, therefore, to create.
+So I suppose it was only a matter of time before I developed my own system to reduce the friction of managing research documents.
+The result is
+<a href="https://github.com/rubiojimenez/writing-toolkit">Writing Toolkit</a>,
+a repository I have maintained since January 2024.
+</p>
+<p>
+The collection includes LaTeX templates for documents ranging from papers and letters to replies to everyone’s favourite Referee 2, who is now probably cursing at a pile of AI-generated manuscripts.
+In doing this, I have found that a modular preamble separating packages, macros, and configuration helps keep the main LaTeX files properly focused on content while encouraging coding hygiene.
+</p>
+<p>
+More idiosyncratic are the CLI utilities born out of a healthy combination of some vibe coding and my own obsessions.
+For instance, <code>buildtex</code> lets me easily choose which auxiliary LaTeX files to keep.
+Or <code>builddown</code>, which is a similar tool for Markdown documents.
+Do have a look; you may find something useful.
+Suggestions and contributions on GitHub are welcome.
+</p>
+<p>
+Of course, this collection reflects, more than anything, my relationship with computers.
+</p>
+<p>
+You see, I was barely into my teens when our first PC arrived.
+It was a beige Pentium with a flat screen.
+It ended up being called Sophie.
+Crucially, as it turned out, I had no Internet connection at first.
+So I came to understand a computer as a creative tool.
+Producing documents, burning discs, digitising some of my notebooks, and generally organising information became second nature.
+As a result, I began to think of the file as the fundamental unit of production, much as the sheet of paper had been on my physical desk.
+</p>
+<p>
+To this day, I choose my tools to suit the file at hand instead of fitting the task to an app.
+After all, one would hardly choose which book to read based on the brand of e-reader one owns.
+Or would one?
+</p>
+<p>
+Take my own working habits, for instance.
+VSCodium is admittedly a versatile workshop, and I find it particularly comfortable to handcraft webpages such as this one.
+Yet, even in the age of agents and whatnot, I still indulge myself with Texmaker for focused writing, Writer when I fancy a workflow closer to writing on paper, and Kate for almost everything else.
+Collaborative projects end up on Overleaf now, though I still work locally whenever my colleagues have the patience for it.
+</p>
+<p>
+For all that I use&mdash;and create&mdash;fairly advanced tools at work, I have been teased by loved ones for being behind the times because I keep social media at arm’s length.
+It is true that my engagement with such things peaked with Messenger, Tuenti, and early Facebook, and I did continue using Skype until the very end.
+This is not too surprising, as Skype saw me through my PhD interview in 2015 and, despite its inexplicable downfall, was still quite prominent during the pandemic.
+(You will always be dearly missed in this age of Zoom and Teams.)
+</p>
+<p>
+These days, I do make some use of modern social media for work and to keep in touch with people I care about who live far away.
+However, I also encourage people to contact me by email, notwithstanding that my ability to keep on top of it remains aspirational year after year.
+Still, it beats the absurdity of messaging apps that cannot talk to one another, and, more importantly, having an email archive stretching further back than I care to admit is worth its weight in literature.
+</p>
+<p>
+The key is, I think, the difference between using machines to create, which I find fulfilling, and using machines designed almost entirely for consumption.
+Which brings me to smartphones.
+</p>
+<p>
+Smartphones are very useful as Swiss Army knives: phone, camera, voice recorder, torch, maps, and so on.
+As pocket computers, however, I find them utterly disappointing.
+I cannot easily install the operating system of my choice or simply do as I please with them.
+Hardly my idea of creative freedom.
+And let us not get started on endless scrolling.
+So they remain second-class citizens to me, and I still reach for my travel laptop for most other things.
+</p>
+<p>
+But, in the end, for clear thinking, nothing replaces pen and paper, much as I enjoy a good conversation at a blackboard (not a whiteboard).
+And on days when I have had quite enough, which happens more often as I grow older, I take out my typewriter and leave the world to its own devices.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-20/2026-12-typewriter.jpg" alt="Japanese typewriter">
+<figcaption>
+My Japanese typewriter, acquired in 2017.
+If I like you sufficiently and have your address, you may well receive a letter typed on it.
+</figcaption>
+</figure>]]></content:encoded>
     </item>
 
     <item>
@@ -33,6 +366,42 @@
       <link>https://www.posteriorthoughts.com/2026/08-24/bayes-gets-tractable-one-subspace-at-a-time.html</link>
       <guid>https://www.posteriorthoughts.com/2026/08-24/bayes-gets-tractable-one-subspace-at-a-time.html</guid>
       <pubDate>Mon, 24 Aug 2026 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Guest post by Edward Gandar.
+Portsmouth, 24 August 2026</em>
+</p>
+<p>
+Bayesian quantum estimation is a theory of statistical inference used to estimate unknown parameters encoded in quantum states.
+It is particularly suited for scenarios with limited data and takes into account any prior information known beforehand (if any!).
+The theory can tell you the optimal way to prepare your probe, what measurement to make, and how to best process your data.
+</p>
+<p>
+Many quantum technologies are built on continuous-variable systems, for example the bosonic modes of laser light, with applications ranging from gravitational wave detection to ultra-precise magnetometry.
+The catch is that these systems live in infinite-dimensional Hilbert spaces, which makes the equations defining the optimal strategy difficult to solve.
+So far, Bayesian treatments have mostly had to fall back on numerics.
+</p>
+<p>
+In
+<a href="https://doi.org/10.48550/arXiv.2605.16978">arXiv:2605.16978</a>,
+we suggest an alternative.
+The idea is to stop asking for the globally optimal measurement and estimator, and instead ask for the best one available inside a subspace we choose in advance.
+This turns the optimisation into a convex quadratic problem, with the solution given by a finite-dimensional linear system.
+For Gaussian states, which are completely specified by a mean and a covariance matrix, every entry of this linear system follows from those two objects, so the whole construction remains analytic.
+</p>
+<p>
+Of course, giving up global optimality raises the obvious question: how much do you lose?
+Here the answer has a nice geometric form.
+The subspace-optimal estimator-measurement pair is the projection of the global optimum onto the chosen subspace, and the extra loss you incur is exactly the squared distance between the two.
+You never have to construct the global optimum to find its projection.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/08-24/2026-08-projection-framework.png" alt="Projection framework">
+<figcaption>Projecting onto a tractable subspace.</figcaption>
+</figure>
+<p>
+Best of all, none of this really depends on the states being Gaussian.
+The only requirement is that the relevant moments are finite, and that says nothing about dimension, so the same machinery applies to non-Gaussian continuous-variable probes and to finite-dimensional systems, covering a wide range of estimation scenarios.
+</p>]]></content:encoded>
     </item>
 
     <item>
@@ -40,6 +409,63 @@
       <link>https://www.posteriorthoughts.com/2026/07-18/sketching-madrid-in-words.html</link>
       <guid>https://www.posteriorthoughts.com/2026/07-18/sketching-madrid-in-words.html</guid>
       <pubDate>Sat, 18 Jul 2026 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Madrid, 18 July 2026</em>
+</p>
+<p>
+Madrid has always had a strangely soothing effect on me.
+</p>
+<p>
+Although I never left Torrejón until moving to the UK, between 2008 and 2015 my life was, for all practical purposes, lived in Madrid.
+Ciudad Universitaria, Moncloa, Princesa, Callao, San Bernardo, Plaza de España, and Sol became my natural habitat.
+Torrejón, meanwhile, was mostly where I slept, much as the dormitory town it was once conceived to be.
+</p>
+<p>
+Today, it saddens me to see Madrid gradually following the path taken by other European cities, becoming less a living city than something between a museum and a theme park.
+The visitors riding those omnipresent tourist buses certainly seem uninterested in its soul, while the people who gave it life can barely afford to live within the M-30.
+I have also noticed a certain deterioration in everyday civility since the pandemic, although I suspect that the ingrained culture of ‘please’, ‘thank you’, and ‘sorry’ in the country where I live&mdash;as long as one is not in London or almost anywhere near it&mdash;might have shaped my own expectations more than I am willing to admit.
+</p>
+<p>
+Yet, I find myself returning to Madrid at least once a year, almost as a date with myself, a kind of stress test of who I am today versus who I was then and who I may become tomorrow.
+It was here that many of the intellectual and personal foundations of my adult life were laid.
+There are many stories from those years that deserve to be told, though not today.
+</p>
+<p>
+Two things have remained constant.
+The first is inspiration.
+</p>
+<p>
+There is something about wandering through the city without any particular destination, sitting in familiar cafés, revisiting old corners, or meeting friends after months or years apart that never quite loses its effect.
+Madrid has always invited reflection simply by existing, regardless of the stage of life one happens to be in.
+</p>
+<p>The second is books.</p>
+<p>
+Madrid remains, to this day, a remarkable cultural centre.
+Books appear almost everywhere: extracts displayed inside Metro carriages, second-hand stalls scattered across the streets, independent bookshops, and perhaps most emblematic of all, the historic Cuesta de Moyano.
+It is difficult not to feel that these places sustain an ongoing conversation extending across centuries, one in which echoes from the past remain available to anyone willing to listen, regardless of background or circumstance.
+</p>
+<p>
+That conversation has shaped my own life more than I could possibly describe in a blog post.
+Coming from a less than ideal starting point, books gradually opened worlds that eventually led me towards many of the ideas and worldviews that continue to occupy my thoughts today.
+It is an invitation permanently open to everyone, especially in an age when humanity’s written heritage is more accessible than ever before, although one that few people seem to accept.
+</p>
+<p>
+Perhaps it was therefore particularly fitting that during this trip I finished reading <em>El infinito en un junco</em>, Irene Vallejo’s wonderful journey through the history of books and the written word, and, admittedly, a partial source of inspiration for this post.
+I cannot think of a more appropriate place in which to have turned its final page.
+</p>
+<p>
+But, if there is one thing Madrid continues to offer above everything else, it is people.
+For all its imperfections, Madrid remains a place whose greatest strength lies in the warmth of those who inhabit it, whether lifelong residents, recent arrivals, or those merely passing through.
+Everyone’s story is welcome.
+There is always room for one more conversation, one more coffee, one more unexpected encounter.
+</p>
+<p>Until the next time.</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/07-18/2026-07-madrid-sunset.jpg" alt="Madrid sunset">
+<figcaption>
+Sunset over Avenida de América, taken while walking with my good friend Héctor.
+</figcaption>
+</figure>]]></content:encoded>
     </item>
 
     <item>
@@ -47,6 +473,67 @@
       <link>https://www.posteriorthoughts.com/2026/05-29/a-personal-space-to-think.html</link>
       <guid>https://www.posteriorthoughts.com/2026/05-29/a-personal-space-to-think.html</guid>
       <pubDate>Fri, 29 May 2026 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Exeter, 29 May 2026</em>
+</p>
+<p>
+The repository for my website started in 2020, although it was not until the end of 2021 that it became a proper site.
+Having spent most of my career in the UK so far, I suppose I was introduced fairly early to the need to cultivate a so-called personal brand.
+My publication profiles and the various academic webpages and social media accounts I have maintained over the years have already served that purpose, but I have generally found most of them more time-consuming than engaging.
+</p>
+<p>
+So, in time, I ended up creating my own space.
+Being a child of the 1990s, I suspect part of me always wanted something resembling the internet of that era.
+It is, of course, a professional website, but it is also ultimately a personal one.
+A place for research and, through this blog, for the sporadic thought that seems worth sharing.
+I like it this way.
+</p>
+<p>
+My website has undergone several changes over the years.
+The largest overhaul took place during the summer of 2025, a period of transition in my life.
+That change transformed the clean, old-fashioned template I originally purchased into a mobile-friendly site created from scratch, with some help from ChatGPT on the code needed to realise the design I had in mind.
+The end result inevitably retained traces of my millennial inheritance and the days of Myspace.
+</p>
+<p>
+Yet, despite all these changes, the core principles I wrote down in the first versions have remained fairly constant across iterations.
+A Ship of Theseus of sorts, one might say.
+</p>
+<p>
+For example, while I spent much of my formative years drawn to mathematics, philosophy, and literature, I eventually found myself attracted to theoretical physics, in part, because of the need to seek rational accounts of the natural phenomena that shape our experience, using mathematics to extract meaning from empirical data.
+Time and information are two notions that have never ceased to fascinate me.
+</p>
+<p>
+As I progressed through my PhD&mdash;those wonderful days at Sussex&mdash;and began to appreciate how powerful it is to view probability theory as an extension of logical reasoning, it gradually became clear to me that it provides perhaps the most effective framework available for connecting physical theories with experiments.
+This, combined with a strong inclination towards logical consistency, made it difficult to avoid the conclusion that progress in understanding often emerges simply from identifying inconsistencies and resolving them.
+</p>
+<p>
+Finding the work of Jaynes on probability theory in 2016 played a crucial role.
+Reading its first chapter, in an edition sitting on my bookshelf as we speak, I remember immediately connecting it to lessons in propositional logic and epistemology at my high school almost exactly ten years earlier.
+In retrospect, this path has irreversibly changed the way I do physics.
+</p>
+<p>
+At the same time, I do not see science as a purely abstract pursuit.
+While it is perhaps neither fashionable nor strategic these days to present oneself as a thinker&mdash;heaven forbid motivations other than practicality, even when my work happens to be highly practical due to its applications in quantum technologies&mdash;I aim for research that identifies principles and brings clarity, while translating both into useful methodology.
+I regard this as a key societal contribution of theoretical work.
+</p>
+<p>
+Since some of these ideas first crystallised during my transition from Sussex to Exeter, it seemed appropriate to dedicate an entry to them now that I find myself back in one of my most beloved cities in the UK.
+Across the many places where I have lived during the last decade, Exeter is a point of continuity in an otherwise international life.
+It is one of the few places to which I have repeatedly returned, and one where some of the most productive periods of my career took place.
+</p>
+<p>
+In that sense, the photographs below, taken in Exeter last month, seem a fitting way to close this reflection.
+</p>
+<div>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/05-29/2026-04-exeter-night.jpg" alt="Exeter night">
+<figcaption>The clarity of silence.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/05-29/2026-04-exeter-dawn.jpg" alt="Exeter dawn">
+<figcaption>The shape of the horizon.</figcaption>
+</figure>
+</div>]]></content:encoded>
     </item>
 
     <item>
@@ -54,6 +541,40 @@
       <link>https://www.posteriorthoughts.com/2025/12-31/metrology-in-the-international-year-of-quantum-science-and-technology.html</link>
       <guid>https://www.posteriorthoughts.com/2025/12-31/metrology-in-the-international-year-of-quantum-science-and-technology.html</guid>
       <pubDate>Wed, 31 Dec 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Torrej&oacute;n de Ardoz, 31 December 2025</em>
+</p>
+<p>
+On this last day of the International Year of Quantum Science and Technology, it seems fitting to highlight a recent manuscript,
+<a href="https://doi.org/10.48550/arXiv.2511.16645">arXiv:2511.16645</a>,
+addressing a fundamental but unresolved question in quantum estimation theory: <em>how measurement incompatibility limits achievable precision in Bayesian multiparameter settings</em>.
+</p>
+<p>
+In this work, with Francesco Albarelli and Dominic Branford&mdash;both excellent collaborators, as always&mdash;we develop a comprehensive and self-contained formulation that sets a solid foundation for organising research in this field, and use it to operationally quantify the impact of measurement incompatibility.
+</p>
+<p>
+Our main result shows that, even at the single-shot level, measurement incompatibility can increase the minimum quadratic loss by <strong>at most a factor of two</strong> relative to the idealised benchmark where individually optimal measurements are assumed compatible.
+This benchmark is defined by what we term the <strong>symmetric posterior mean (SPM) bound</strong>, which was explicitly identified in
+<a href="https://doi.org/10.48550/arXiv.1906.04123">arXiv:1906.04123</a>,
+with subsequent discussions in
+<a href="https://doi.org/10.48550/arXiv.1907.06628">arXiv:1907.06628</a>
+and
+<a href="https://doi.org/10.48550/arXiv.2001.11742">arXiv:2001.11742</a>.
+</p>
+<p>
+Furthermore, we derive explicit optimality conditions and provide a hierarchy of upper and lower bounds on the minimum quadratic loss based on monotone metrics and ideas from hypothesis testing, together with practical tools for evaluating precision limits in concrete models.
+These include the open-source <em>multipar_bayes</em> Python package, available on
+<a href="https://github.com/dbranford/multipar_bayes">GitHub</a>.
+The framework is illustrated through detailed examples covering quantum imaging, phase and diffusion estimation, and planar tomography, with accompanying code archived on
+<a href="https://zenodo.org/records/17814129">Zenodo</a>.
+</p>
+<p>
+The work opens several promising avenues, including pushing the boundaries of what adaptive sensing schemes can achieve and providing a universal framework for performing measurements relevant to fundamental physics.
+Perhaps more importantly, it sits within a long-standing effort to understand quantum measurement and estimation theory, building on foundations laid by Heisenberg, Schrödinger, Born, Dirac, and later by Jaynes, Helstrom, Personick, and Holevo, as well as many others across the last century of developments in quantum and information sciences.
+</p>
+<p>
+One can only hope that the next hundred years will continue to bring both conceptual clarity and new discoveries in this field.
+</p>]]></content:encoded>
     </item>
 
     <item>
@@ -61,6 +582,27 @@
       <link>https://www.posteriorthoughts.com/2025/12-30/an-anachronism-in-plain-sight.html</link>
       <guid>https://www.posteriorthoughts.com/2025/12-30/an-anachronism-in-plain-sight.html</guid>
       <pubDate>Tue, 30 Dec 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Torrej&oacute;n de Ardoz, 30 December 2025</em>
+</p>
+<p>
+Today I passed by the Palacio del Infantado, in Guadalajara.
+Despite growing up relatively close to it, I had barely visited the city, though I had spent time in other fantastic places in Castilla-La Mancha, such as Albacete, Toledo, and Cuenca.
+This region never disappoints, least of all its people.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-30/2025-12-30-infantado.jpg" alt="Palace of El Infantado">
+<figcaption>
+The Palace of El Infantado, Guadalajara.
+</figcaption>
+</figure>
+<p>
+Philip II of Spain, El Prudente, married Elisabeth of Valois here.
+He is particularly interesting to a Spaniard with deep ties to the UK, given his long and complex history with England, though that is a story for another time.
+</p>
+<p>
+The palace still stands in a world that now has little to do with it and rarely remembers it, yet that world remains the result of what we once were.
+</p>]]></content:encoded>
     </item>
 
     <item>
@@ -68,6 +610,25 @@
       <link>https://www.posteriorthoughts.com/2025/12-23/after-the-winter-solstice.html</link>
       <guid>https://www.posteriorthoughts.com/2025/12-23/after-the-winter-solstice.html</guid>
       <pubDate>Tue, 23 Dec 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Torrej&oacute;n de Ardoz, 23 December 2025</em>
+</p>
+<p>
+After the winter solstice, light that seemed gone begins its return.
+</p>
+<p>
+It never truly leaves.
+It only dims and rests.
+</p>
+<p>
+Each day it rises again, reclaiming the sky.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-23/2025-12-22-manor-park.jpg" alt="Manor Park Village">
+<figcaption>
+Manor Park Village at sunset.
+</figcaption>
+</figure>]]></content:encoded>
     </item>
 
     <item>
@@ -75,6 +636,33 @@
       <link>https://www.posteriorthoughts.com/2025/12-21/more-on-symmetry-and-geometry-in-quantum-sensing.html</link>
       <guid>https://www.posteriorthoughts.com/2025/12-21/more-on-symmetry-and-geometry-in-quantum-sensing.html</guid>
       <pubDate>Sun, 21 Dec 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Guildford, 21 December 2025</em>
+</p>
+<p>
+As 2025 comes to a close, a brief note on
+<a href="https://www.posteriorthoughts.com/2025/02-21/on-with-global-sensing.html">work released earlier this year</a>:
+<em>On the role of symmetry and geometry in global quantum sensing</em>, published in
+<a href="https://doi.org/10.1088/2058-9565/ae08e1">Quantum Sci. Technol., 10, 045053</a>.
+</p>
+<p>
+The core contribution is an <strong>operational recipe to compute symmetry functions</strong> for quantum estimation problems.
+These functions are the key objects needed to construct consistent loss functions and, therefore, to fix the optimisation criterion that defines what it means for estimators and POVMs to be optimal.
+Within the framework of location-isomorphic metrology, this construction identifies globally optimal strategies.
+</p>
+<p>
+We show that carrying out this construction amounts, in practice, to identifying the appropriate notion of <strong>prior ignorance</strong>, which can be derived either from physical symmetries or from the geometry of the state space.
+This unifies a wide range of practically relevant estimation problems, e.g., rate estimation, thermometry, scale and coherence estimation, well beyond standard phase estimation, which follows a different logic.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-21/2025-10-qst-flowchart.jpg" alt="Flowchart of the symmetry- and geometry-informed construction of loss functions">
+<figcaption>
+Symmetry- and geometry-informed construction of loss functions.
+</figcaption>
+</figure>
+<p>
+Once the optimality criterion is fixed in this way, <strong>symmetry-informed adaptive quantum sensing algorithms</strong> follow naturally, providing globally optimal estimators and measurement strategies under finite data and realistic experimental constraints.
+</p>]]></content:encoded>
     </item>
 
     <item>
@@ -82,6 +670,15 @@
       <link>https://www.posteriorthoughts.com/2025/11-06/quiet-transitions.html</link>
       <guid>https://www.posteriorthoughts.com/2025/11-06/quiet-transitions.html</guid>
       <pubDate>Thu, 06 Nov 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Guildford, 6 November 2025</em>
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/11-06/2025-10-shrewsbury.jpg" alt="Shrewsbury">
+<figcaption>
+Where the hills meet the fading sun, near Shrewsbury, October 2025.
+</figcaption>
+</figure>]]></content:encoded>
     </item>
 
     <item>
@@ -89,6 +686,47 @@
       <link>https://www.posteriorthoughts.com/2025/10-08/capturing-fleeting-moments.html</link>
       <guid>https://www.posteriorthoughts.com/2025/10-08/capturing-fleeting-moments.html</guid>
       <pubDate>Wed, 08 Oct 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Guildford, 8 October 2025</em>
+</p>
+<div>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2025-08-surrey-uni.jpg" alt="Surrey campus">
+<figcaption>Summer at the University of Surrey, August 2025.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2025-07-pisa-tower-night.jpg" alt="Pisa tower">
+<figcaption>The Leaning Tower of Pisa glowing against the night sky, July 2025.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2024-02-les-diablerets.jpg" alt="Les Diablerets">
+<figcaption>Swiss white gold over Les Diablerets, February 2024.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-08-stonehenge.jpg" alt="Stonehenge">
+<figcaption>Digging up the past at Stonehenge, August 2023.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-08-cambridge.jpg" alt="Cambridge">
+<figcaption>A sunny day in Cambridge,<br> August 2023.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-07-milan.jpg" alt="Milan">
+<figcaption>Drawing on Milan’s strength, July 2023.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-03-guildford.jpg" alt="Guildford">
+<figcaption>Dawn light over Guildford rooftops, March 2023.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-01-exeter-uni.jpg" alt="Exeter campus">
+<figcaption>Looking over the University of Exeter, January 2023.</figcaption>
+</figure>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2022-10-exeter.jpg" alt="Exeter">
+<figcaption>Sunset over Exeter High Street, October 2022.</figcaption>
+</figure>
+</div>]]></content:encoded>
     </item>
 
     <item>
@@ -96,6 +734,17 @@
       <link>https://www.posteriorthoughts.com/2025/07-27/a-summer-highlight-in-pisa.html</link>
       <guid>https://www.posteriorthoughts.com/2025/07-27/a-summer-highlight-in-pisa.html</guid>
       <pubDate>Sun, 27 Jul 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p>
+<em>Guildford, 27 July 2025</em>
+</p>
+<p>
+I have spent a wonderful few days in Pisa giving a talk and discussing quantum estimation theory with Francesco Albarelli and Dominic Branford.
+Fantastic science and a city with a Mediterranean vibe that felt just like home.
+</p>
+<figure>
+<img style="max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/07-27/2025-07-pisa-tower.jpg" alt="Tower of Pisa">
+<figcaption>The Leaning Tower of Pisa.</figcaption>
+</figure>]]></content:encoded>
     </item>
 
     <item>
@@ -103,6 +752,27 @@
       <link>https://www.posteriorthoughts.com/2025/02-21/on-with-global-sensing.html</link>
       <guid>https://www.posteriorthoughts.com/2025/02-21/on-with-global-sensing.html</guid>
       <pubDate>Fri, 21 Feb 2025 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p><em>Virginia Water, 21 February 2025</em></p>
+<p>
+Today, my colleagues and I have released a new preprint on the foundations of quantum sensing, one of the three pillars of quantum technologies:
+<a href="https://doi.org/10.48550/arXiv.2502.14817">arXiv:2502.14817</a>.
+</p>
+<p>
+From the choice of ignorance priors and loss functions to the practical implementation of adaptive algorithms with optimal estimators, POVMs, and their uncertainties, this tutorial-style contribution provides a cohesive formulation of global quantum sensing, metrology, and estimation through Bayesian principles of symmetry and geometry.
+</p>
+<p>
+Ongoing work applying this to practical sensing platforms includes
+<a href="https://doi.org/10.48550/arXiv.2410.10615">arXiv:2410.10615</a>,
+<a href="https://doi.org/10.48550/arXiv.2310.02771">arXiv:2310.02771</a>,
+and
+<a href="https://doi.org/10.48550/arXiv.2204.11816">arXiv:2204.11816</a>.
+In these works, as in our new preprint, the concept of a location-isomorphic parameter
+(<a href="https://doi.org/10.48550/arXiv.2402.16410">arXiv:2402.16410</a>)
+plays a central role, and these works validate it experimentally.
+</p>
+<p>
+These results have been made possible by an international collaboration across five universities: Siegen, Nottingham, Exeter, La Laguna, and Surrey.
+</p>]]></content:encoded>
     </item>
 
     <item>
@@ -110,6 +780,46 @@
       <link>https://www.posteriorthoughts.com/2009/11-24/quince-a%C3%B1os-de-pasi%C3%B3n-por-la-astronom%C3%ADa.html</link>
       <guid>https://www.posteriorthoughts.com/2009/11-24/quince-a%C3%B1os-de-pasi%C3%B3n-por-la-astronom%C3%ADa.html</guid>
       <pubDate>Tue, 24 Nov 2009 12:00:00 +0000</pubDate>
+      <content:encoded><![CDATA[<p><em>Madrid, 24 de noviembre de 2009</em></p>
+<p>
+<em>
+The following piece, written in Spanish, was published in Tribuna Complutense
+(<a href="https://www.posteriorthoughts.com/2009/11-24/quince-a%C3%B1os-de-pasi%C3%B3n-por-la-astronom%C3%ADa.pdf">see the original</a>)
+to celebrate the 15th anniversary of ASAAF-UCM, the amateur astronomy society of the Complutense University of Madrid.
+I joined ASAAF on my first day on campus in autumn 2008, later led it for a couple of years, and remained a member until spring 2012.
+This entry was moved from my home page to this blog on 27 October 2026.
+</em>
+</p>
+<p>
+El ser humano actual desentraña continuamente misterios que en otras épocas supusieron un hito inigualable.
+Nuestros avances, nuestros descubrimientos o incluso nosotros mismos.
+Y, sin embargo, el firmamento no ha dejado de maravillarnos desde tiempos remotos.
+¿Qué tiene el cielo nocturno para que nos fascine de ese modo?
+</p>
+<p>
+Cuando alzamos la vista, nuestros ojos nos muestran puntos luminosos que parecen estar sujetos a la bóveda celeste.
+En vez de eso, como si se dirigiera a nosotros, el cielo nos muestra la historia de las civilizaciones antiguas plasmadas por ellas mismas en las constelaciones.
+Ya sea debido al gusto por las leyendas que las acompañan o puede que por el hecho de que nos permiten orientarnos, nos pasamos horas observándolas.
+</p>
+<p>
+Nuestra curiosidad innata nos impide conformarnos con tal asunto; queremos saber más.
+Planetas, lunas, nebulosas, supernovas, galaxias o agujeros negros: la Tierra es una minúscula parte de ese Todo.
+Quizá no dispongamos de grandes y costosos equipos; es posible que no entendamos demasiado de leyes universales, pero tenemos excelentes alternativas.
+Con un placer infinito, aficionados de todos los calibres nos reunimos para contemplar la realidad existente más allá del planeta azul.
+</p>
+<p>
+Cualquier excusa es buena para tal efecto.
+En algunas ocasiones el acto acontece en el mismísimo centro de la capital y, aunque nos vemos en la obligación de lidiar con el excesivo uso de la bombilla, ninguna farola supone una barrera que consiga detenernos.
+Buscamos otras vías, como las visitas a la naturaleza.
+Realmente es difícil olvidar esas acampadas que concentran el compañerismo de la convivencia con las inverosímiles anécdotas que suceden, mientras que, por otro lado, los veteranos comparten su saber con los que menos experiencia tienen.
+¡Qué mejor manera de indagar en el cosmos!
+Parece que el incesante flujo de Astrónomos que siendo Aficionados se Asocian para lograr entender la maravilla celeste tiene un ritmo de aumento ilimitado, incluso quince años más tarde.
+</p>
+<p>
+El saber astronómico que los científicos manejan hoy en día excede, con mucho, a lo que uno puede descubrir con los telescopios existentes para uso estándar.
+Ellos trabajan en inmensos laboratorios con el fin de hacer mediciones precisas; otros simplemente nos juntamos por nuestra afición.
+Lo que no podemos olvidar, y ha de quedar patente, es que todos compartimos las mismas estrellas.
+</p>]]></content:encoded>
     </item>
 
   </channel>
