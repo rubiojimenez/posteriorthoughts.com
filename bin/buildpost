@@ -13,7 +13,9 @@ Usage:
 Behaviour:
     The HTML is written next to the Markdown file, which must live in a
     YYYY/MM-DD folder matching the date line. The post is added to its year
-    in index.html and the RSS feed is regenerated from all posts.
+    in index.html and the RSS feed is regenerated from all posts. Optional
+    summary and kind lines in the YAML header become the page description,
+    the blurb under the title in the index, and a label before its date.
 """
 
 import argparse
@@ -37,6 +39,7 @@ MONTHS = {
 
 CONTENT_WIDTH = 770  # text column, as in style.css
 FIGURE_WIDTH = 350   # default --figure-maxw
+GALLERY_GAP = 15     # between gallery columns
 GAP = 10             # between images sharing a caption
 
 
@@ -107,9 +110,11 @@ def shared(block: str) -> list[str]:
     found = images(block)
     caption = block.split("\n\n")[-1].removesuffix(":::").strip()
     widths = [px(attrs["width"]) for _, _, attrs in found]
-    out = [f'<figure class="post-figure" style="--figure-maxw: {sum(widths) + GAP * (len(widths) - 1)}px;">',
+    total = sum(widths) + GAP * (len(widths) - 1)
+    out = [f'<figure class="post-figure" style="--figure-maxw: {total}px;">',
            f'  <div style="display: flex; gap: {GAP}px; max-width: var(--figure-maxw); margin: 0 auto;">']
-    out += [f"    {img(src, attrs, f'flex: {w} 1 0; min-width: 0;')}" for (_, src, attrs), w in zip(found, widths)]
+    for (_, src, attrs), width in zip(found, widths):
+        out.append("    " + img(src, attrs, f"flex: {width} 1 0; min-width: 0;"))
     return out + ["  </div>"] + figcaption(caption, {}) + ["</figure>"]
 
 
@@ -134,8 +139,15 @@ def blocks(body: str) -> list[str]:
 
 
 def parse(text: str) -> dict:
-    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
-    post = {"title": None, "author": "Jesús Rubio", "date": None, "preamble": None, "body": []}
+    yaml = re.match(r"\A---\n(.*?)\n---\n", text, re.S)
+
+    def field(name):
+        found = re.search(rf'^{name}:\s*"?(.*?)"?\s*$', yaml[1], re.M) if yaml else None
+        return found[1] if found else None
+
+    text = text[yaml.end():] if yaml else text
+    post = {"title": None, "author": "Jesús Rubio", "date": None, "preamble": None, "body": [],
+            "summary": field("summary"), "kind": field("kind")}
     for block in blocks(text):
         if block.startswith("# "):
             post["title"] = block[2:].strip()
@@ -190,6 +202,8 @@ def section(post: dict, date: datetime.date) -> list[str]:
 
 def page(post: dict, path: Path, date: datetime.date, lang: str) -> str:
     url = BASE + path.relative_to(BLOG).as_posix()
+    description = (f'\n    <meta name="description" content="{html.escape(post["summary"])}" />'
+                   if post["summary"] else "")
     body = "\n".join(("      " + line).rstrip() for line in section(post, date))
     return f"""<!doctype html>
 <html lang="{lang}">
@@ -197,7 +211,7 @@ def page(post: dict, path: Path, date: datetime.date, lang: str) -> str:
     <meta charset="utf-8" />
     <title>{html.escape(post['title'])} | Posterior thoughts</title>
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="author" content="{post['author']}" />
+    <meta name="author" content="{post['author']}" />{description}
     <link rel="canonical" href="{url}" />
     <link rel="stylesheet" href="../../style/style.css" />
     <link rel="icon" type="image/png" href="../../style/favicon.png" />
@@ -222,9 +236,9 @@ def page(post: dict, path: Path, date: datetime.date, lang: str) -> str:
 
       <nav>
         <ul>
-          <li><a href="../../index.html">Recent</a></li>
+          <li><a href="../../index.html">Posts</a></li>
           <li><a href="../../archive.html">Archive</a></li>
-          <li><a href="https://www.rubiojimenez.com/">Website</a></li>
+          <li><a href="https://www.rubiojimenez.com/">Author</a></li>
         </ul>
       </nav>
     </div>
@@ -255,21 +269,26 @@ def page(post: dict, path: Path, date: datetime.date, lang: str) -> str:
 def update_index(post: dict, path: Path, date: datetime.date, lang: str) -> None:
     """Add the post to its year in index.html, or in archive.html if the year was archived."""
     index, archive = BLOG / "index.html", BLOG / "archive.html"
-    section = f'<section id="y{date.year}"'
-    target = archive if section not in index.read_text(encoding="utf-8") and \
-        section in archive.read_text(encoding="utf-8") else index
+    marker = f'<section id="y{date.year}"'
+    in_index = marker in index.read_text(encoding="utf-8")
+    target = archive if not in_index and marker in archive.read_text(encoding="utf-8") else index
     text = target.read_text(encoding="utf-8")
     href = path.relative_to(BLOG).as_posix()
-    entry = (f'        <li>\n          <a href="{href}">{html.escape(post["title"])}</a>'
-             f' <em>({short_date(date, lang)})</em>\n        </li>\n')
+    place = post["date"].split("\n")[-1].rsplit(",", 1)[0]
+    lines = [f'<a href="{href}">{html.escape(post["title"])}</a>']
+    if post["summary"]:
+        lines.append(f'<span class="entry-summary">{inline(post["summary"])}</span>')
+    kind = f'{html.escape(post["kind"])} &middot; ' if post["kind"] else ""
+    lines.append(f'<span class="entry-meta">{kind}{html.escape(place)}, {short_date(date, lang)}</span>')
+    entry = "        <li>\n" + "".join(f"          {line}\n" for line in lines) + "        </li>\n"
 
-    if section not in text:
-        new = (f'    {section} class="entry archive">\n      <h3>{date.year}</h3>\n\n'
+    if marker not in text:
+        new = (f'    {marker} class="entry archive">\n      <h3>{date.year}</h3>\n\n'
                f'      <ul>\n      </ul>\n    </section>\n\n    <hr class="section-divider">\n\n')
         first = text.index("    <section")
         text = text[:first] + new + text[first:]
 
-    year = re.search(rf'({section}.*?<ul>\n)(.*?)(      </ul>)', text, re.S)
+    year = re.search(rf'({marker}.*?<ul>\n)(.*?)(      </ul>)', text, re.S)
     entries = [e for e in re.findall(r" *<li>\n.*?</li>\n", year[2], re.S) if f'"{href}"' not in e]
     entries = sorted(entries + [entry], key=lambda e: re.search(r'href="([^"]*)"', e)[1], reverse=True)
     text = text[:year.start(2)] + "\n".join(entries) + text[year.end(2):]
@@ -281,7 +300,7 @@ def update_index(post: dict, path: Path, date: datetime.date, lang: str) -> None
 def feed_widths(content: str) -> str:
     """Give each image its width on the web page, as data-w."""
     def gallery_widths(m):
-        width = (CONTENT_WIDTH - 15 * 2) // 3 if "post-gallery--3" in m[1] else FIGURE_WIDTH
+        width = (CONTENT_WIDTH - 2 * GALLERY_GAP) // 3 if "post-gallery--3" in m[1] else FIGURE_WIDTH
         return m[0].replace("<img ", f'<img data-w="{width}" ')
     content = re.sub(r'<div class="(post-gallery[^"]*)">.*?</div>', gallery_widths, content, flags=re.S)
 
@@ -292,10 +311,19 @@ def feed_widths(content: str) -> str:
         if flex:
             widths = iter(flex)
             return re.sub(r"<img ", lambda _: f'<img data-w="{next(widths)}" ', m[0])
-        width = re.search(r"--figure-maxw: (\d+)px", m[1])
-        width = CONTENT_WIDTH if "--wide" in m[1] else int(width[1]) if width else FIGURE_WIDTH
+        if "--wide" in m[1]:
+            width = CONTENT_WIDTH
+        else:
+            maxw = re.search(r"--figure-maxw: (\d+)px", m[1])
+            width = int(maxw[1]) if maxw else FIGURE_WIDTH
         return m[0].replace("<img ", f'<img data-w="{width}" ')
     return re.sub(r"<figure([^>]*)>.*?</figure>", figure_widths, content, flags=re.S)
+
+
+def absolute(link: str, page: str) -> str:
+    if re.match(r"[a-z]+:|#", link):
+        return link
+    return urljoin(page, quote(html.unescape(link)))
 
 
 def feed_content(text: str, url: str) -> str:
@@ -303,10 +331,9 @@ def feed_content(text: str, url: str) -> str:
     content = re.sub(r"\s*<h3>.*?</h3>", "", content, count=1, flags=re.S)
     content = feed_widths(content)
     content = re.sub(r'\s(?:style|class|target|rel)="[^"]*"', "", content)
-    content = re.sub(r'(src|href)="([^"]*)"',
-                     lambda m: f'{m[1]}="{m[2] if re.match(r"[a-z]+:|#", m[2]) else urljoin(url, quote(html.unescape(m[2])))}"',
-                     content)
-    content = re.sub(r'<img data-w="(\d+)" ', r'<img width="\1" style="width: \1px; max-width: 100%; height: auto;" ', content)
+    content = re.sub(r'(src|href)="([^"]*)"', lambda m: f'{m[1]}="{absolute(m[2], url)}"', content)
+    content = re.sub(r'<img data-w="(\d+)" ',
+                     r'<img width="\1" style="width: \1px; max-width: 100%; height: auto;" ', content)
     content = content.replace("<figure>", '<figure style="margin: 25px 0 15px; text-align: center;">')
     content = content.replace("<figcaption>", '<figcaption style="margin-top: 5px; color: #4f5853;">')
     return "\n".join(line.strip() for line in content.strip().splitlines() if line.strip())
@@ -320,7 +347,8 @@ def update_feed() -> None:
         date = datetime.datetime(int(path.parent.parent.name), int(path.parent.name[:2]),
                                  int(path.parent.name[3:]), 12, tzinfo=datetime.timezone.utc)
         url = BASE + quote(path.relative_to(BLOG).as_posix())
-        items.append((date, title, url, feed_content(text, url)))
+        summary = re.search(r'<meta name="description" content="([^"]*)"', text)
+        items.append((date, title, url, summary[1] if summary else None, feed_content(text, url)))
 
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
@@ -333,15 +361,14 @@ def update_feed() -> None:
            "    <language>en</language>",
            f'    <atom:link href="{BASE}feed/feed.xml" rel="self" type="application/rss+xml" />',
            ""]
-    for date, title, url, content in sorted(items, reverse=True):
+    for date, title, url, summary, content in sorted(items, reverse=True):
         out += ["    <item>",
                 f"      <title>{title}</title>",
                 f"      <link>{url}</link>",
                 f"      <guid>{url}</guid>",
-                f"      <pubDate>{email.utils.format_datetime(date)}</pubDate>",
-                f"      <content:encoded><![CDATA[{content}]]></content:encoded>",
-                "    </item>",
-                ""]
+                f"      <pubDate>{email.utils.format_datetime(date)}</pubDate>"]
+        out += [f"      <description>{summary}</description>"] if summary else []
+        out += [f"      <content:encoded><![CDATA[{content}]]></content:encoded>", "    </item>", ""]
     out += ["  </channel>", "</rss>", ""]
     (BLOG / "feed" / "feed.xml").write_text("\n".join(out), encoding="utf-8")
 
