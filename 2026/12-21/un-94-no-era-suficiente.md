@@ -2,6 +2,8 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Un eclipse de medio minuto, un cristal de soldador y el bar de siempre."
+kind: "Relato"
 ---
 
 # Un 94 % no era suficiente

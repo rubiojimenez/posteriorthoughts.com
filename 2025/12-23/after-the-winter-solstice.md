@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Light returning over Manor Park Village."
 ---
 
 # After the winter solstice

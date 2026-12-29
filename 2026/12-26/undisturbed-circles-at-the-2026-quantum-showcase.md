@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "A London exhibition, familiar faces from Sussex, and Archimedes guarding his circles."
 ---
 
 # Undisturbed circles at the 2026 Quantum Showcase

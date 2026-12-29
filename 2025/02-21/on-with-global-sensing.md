@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "A tutorial-style work on global quantum sensing, from priors to adaptive algorithms."
 ---
 
 # On with global sensing

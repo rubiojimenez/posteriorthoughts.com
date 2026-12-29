@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Farolas, telescopios y un cielo que sigue fascinando, en Tribuna Complutense."
 ---
 
 # Quince años de pasión por la astronomía

@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Measurement incompatibility, a factor of two, and where it all came from."
 ---
 
 # Metrology in the International Year of Quantum Science and Technology

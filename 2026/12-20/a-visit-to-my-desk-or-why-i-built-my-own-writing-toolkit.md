@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "On files, a beige Pentium called Sophie, and a typewriter."
 ---
 
 # A visit to my desk, or why I built my own writing toolkit

@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Passing by the Palacio del Infantado in Guadalajara."
 ---
 
 # An anachronism in plain sight

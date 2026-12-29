@@ -2,6 +2,8 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Trading a little optimality for a formula."
+kind: "Guest post"
 ---
 
 # Bayes gets tractable one subspace at a time

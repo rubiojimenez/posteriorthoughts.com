@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Life in pictures between 2022 and 2025."
 ---
 
 # Capturing fleeting moments

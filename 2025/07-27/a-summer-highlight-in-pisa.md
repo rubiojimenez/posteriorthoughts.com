@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Estimation theory gets Mediterranean."
 ---
 
 # A summer highlight in Pisa

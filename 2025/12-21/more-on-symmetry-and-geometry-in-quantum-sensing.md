@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "A recipe for symmetry functions, prior ignorance, and globally optimal sensing."
 ---
 
 # More on symmetry and geometry in quantum sensing

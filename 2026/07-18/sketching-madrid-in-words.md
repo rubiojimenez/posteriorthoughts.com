@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "A yearly date with my adoptive city, and with who I was in it."
 ---
 
 # Sketching Madrid in words
