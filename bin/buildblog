@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+
+# Author: Jesús Rubio
+# Email: jesus@rubiojimenez.com
+# Created: 2026-12
+
+"""
+Compile blog posts into a single PDF using Pandoc and XeLaTeX.
+
+Usage:
+    buildblog
+    buildblog --year 2025
+    buildblog --decade 2020
+    buildblog --year 2025 -o file.pdf
+
+Behaviour:
+    Posts are taken from their Markdown sources in chronological order:
+    all of them, those of one year, or those of one decade. The default
+    output is posterior-thoughts.pdf in the current folder, with the year
+    or decade appended when given.
+"""
+
+import argparse
+import datetime
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+from urllib.parse import urljoin
+
+BLOG = Path(__file__).resolve().parent.parent
+BASE = "https://www.posteriorthoughts.com/"
+
+
+def header(period: str) -> str:
+    subtitle = f"Dr Jesús Rubio's blog, {period}" if period else "Dr Jesús Rubio's blog"
+    return f"""---
+title: Posterior thoughts
+subtitle: {subtitle}
+author: Jesús Rubio Jiménez
+date: {datetime.date.today():%B %Y}
+toc: true
+geometry: margin=3cm
+mainfont: Libertinus Serif
+fontsize: 12pt
+---
+"""
+
+
+def chapter(path: Path) -> str:
+    folder = path.parent.relative_to(BLOG).as_posix() + "/"
+    text = re.sub(r"\A---\n.*?\n---\n", "", path.read_text(encoding="utf-8"), flags=re.S)
+    text = text.replace("**Jesús Rubio Jiménez**\n", "")
+
+    def target(m):
+        url = m[2]
+        if re.match(r"[a-z]+:|#", url):
+            return m[0]
+        if url.endswith((".html", ".pdf")):
+            return f"{m[1]}({urljoin(BASE + folder, url)})"
+        return f"{m[1]}({folder}{url})"
+
+    text = re.sub(r"(\])\((.+?)\)", target, text)
+    return "\\newpage\n\n" + text.strip() + "\n"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="buildblog", description="Compile blog posts into one PDF.")
+    period = parser.add_mutually_exclusive_group()
+    period.add_argument("--year", type=int, help="Only posts from this year.")
+    period.add_argument("--decade", type=int, help="Only posts from the decade starting this year, e.g. 2020.")
+    parser.add_argument("-o", "--output", type=Path, help="Output PDF file.")
+    args = parser.parse_args()
+
+    posts = sorted(BLOG.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]-[0-9][0-9]/*.md"))
+    label = ""
+    if args.year:
+        posts = [p for p in posts if int(p.parent.parent.name) == args.year]
+        label = str(args.year)
+    elif args.decade:
+        start = args.decade - args.decade % 10
+        posts = [p for p in posts if start <= int(p.parent.parent.name) < start + 10]
+        label = f"{start}s"
+    if not posts:
+        sys.exit("Error: no posts found")
+
+    output = args.output or Path(f"posterior-thoughts{'-' + label if label else ''}.pdf")
+
+    with tempfile.NamedTemporaryFile("w", suffix=".md", encoding="utf-8", delete=False) as book:
+        book.write(header(label) + "\n" + "\n".join(chapter(p) for p in posts))
+
+    cmd = ["pandoc", book.name, "-o", str(output.resolve()), "--pdf-engine=xelatex",
+           f"--resource-path={BLOG}", f"--lua-filter={BLOG / 'bin' / 'figures.lua'}"]
+    try:
+        subprocess.run(cmd, check=True, cwd=BLOG)
+    except FileNotFoundError:
+        sys.exit("Error: pandoc not found on PATH")
+    except subprocess.CalledProcessError as exc:
+        print("Error: pandoc failed. See message above.", file=sys.stderr)
+        sys.exit(exc.returncode)
+    finally:
+        Path(book.name).unlink()
+
+    print(f"Built {output}")
+
+
+if __name__ == "__main__":
+    main()

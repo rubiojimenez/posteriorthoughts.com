@@ -1,0 +1,375 @@
+#!/usr/bin/env python3
+
+# Author: Jesús Rubio
+# Email: jesus@rubiojimenez.com
+# Created: 2026-12
+
+"""
+Build a blog post from its Markdown source and update the index and feed.
+
+Usage:
+    buildpost 2026/12-26/post.md
+
+Behaviour:
+    The HTML is written next to the Markdown file, which must live in a
+    YYYY/MM-DD folder matching the date line. The post is added to its year
+    in index.html and the RSS feed is regenerated from all posts.
+"""
+
+import argparse
+import datetime
+import email.utils
+import html
+import re
+import sys
+from pathlib import Path
+from urllib.parse import quote, urljoin
+
+BLOG = Path(__file__).resolve().parent.parent
+BASE = "https://www.posteriorthoughts.com/"
+
+MONTHS = {
+    "en": ["January", "February", "March", "April", "May", "June", "July",
+           "August", "September", "October", "November", "December"],
+    "es": ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio",
+           "agosto", "septiembre", "octubre", "noviembre", "diciembre"],
+}
+
+CONTENT_WIDTH = 770  # text column, as in style.css
+FIGURE_WIDTH = 350   # default --figure-maxw
+GAP = 10             # between images sharing a caption
+
+
+# Markdown to HTML
+
+def inline(text: str) -> str:
+    text = html.escape(text, quote=False)
+    text = re.sub(r"`(.+?)`", r"<code>\1</code>", text)
+    text = re.sub(r"\*\[(.+?)\]\{lang=(\w+)\}\*", r'<em lang="\2">\1</em>', text)
+    text = re.sub(r"\[(.+?)\]\{lang=(\w+)\}", r'<span lang="\2">\1</span>', text)
+    text = re.sub(r"\[(.+?)\]\((.+?)\)", r'<a href="\2">\1</a>', text)
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"\*(.+?)\*", r"<em>\1</em>", text)
+    return re.sub(r"\\\n", "<br> ", text)
+
+
+def attributes(text: str) -> dict:
+    attrs = {"class": []}
+    for css, key, value in re.findall(r'\.([\w-]+)|([\w-]+)=("[^"]*"|\S+)', text):
+        if css:
+            attrs["class"].append(css)
+        else:
+            attrs[key] = value.strip('"')
+    return attrs
+
+
+def images(block: str) -> list[tuple[str, str, dict]]:
+    found = re.findall(r"!\[(.*?)\]\((.+?)\)\{(.*?)\}", block, re.S)
+    return [(caption, src, attributes(attrs)) for caption, src, attrs in found]
+
+
+def px(value: str) -> int:
+    return int(value.removesuffix("px"))
+
+
+def img(src: str, attrs: dict, style: str = "") -> str:
+    style = f' style="{style}"' if style else ""
+    return f'<img src="{src}" alt="{html.escape(attrs["alt"])}"{style} />'
+
+
+def figcaption(caption: str, attrs: dict) -> list[str]:
+    if not caption:
+        return []
+    style = f' style="max-width: {attrs["caption-width"]};"' if "caption-width" in attrs else ""
+    return [f"  <figcaption{style}>{inline(caption)}</figcaption>"]
+
+
+def figure(caption: str, src: str, attrs: dict) -> list[str]:
+    if "wide" in attrs["class"]:
+        opening = '<figure class="post-figure post-figure--wide">'
+    elif "width" in attrs:
+        opening = f'<figure class="post-figure" style="--figure-maxw: {attrs["width"]};">'
+    else:
+        opening = '<figure class="post-figure">'
+    return [opening, "  " + img(src, attrs)] + figcaption(caption, attrs) + ["</figure>"]
+
+
+def gallery(block: str) -> list[str]:
+    found = images(block)
+    columns = 2 if len(found) == 2 else 3
+    out = [f'<div class="post-gallery post-gallery--{columns}">']
+    for image in found:
+        out += [""] + ["  " + line for line in figure(*image)]
+    return out + ["</div>"]
+
+
+def shared(block: str) -> list[str]:
+    found = images(block)
+    caption = block.split("\n\n")[-1].removesuffix(":::").strip()
+    widths = [px(attrs["width"]) for _, _, attrs in found]
+    out = [f'<figure class="post-figure" style="--figure-maxw: {sum(widths) + GAP * (len(widths) - 1)}px;">',
+           f'  <div style="display: flex; gap: {GAP}px; max-width: var(--figure-maxw); margin: 0 auto;">']
+    out += [f"    {img(src, attrs, f'flex: {w} 1 0; min-width: 0;')}" for (_, src, attrs), w in zip(found, widths)]
+    return out + ["  </div>"] + figcaption(caption, {}) + ["</figure>"]
+
+
+def paragraph(lines: list[str], css: str = "") -> list[str]:
+    opening = f'<p class="{css}">' if css else "<p>"
+    return [opening] + ["  " + line for line in lines] + ["</p>"]
+
+
+def blocks(body: str) -> list[str]:
+    """Split on blank lines, keeping ::: divs whole."""
+    out, current, fenced = [], [], False
+    for line in body.split("\n"):
+        if line.startswith(":::"):
+            fenced = not fenced
+        if not line.strip() and not fenced:
+            if current:
+                out.append("\n".join(current))
+            current = []
+        else:
+            current.append(line)
+    return out + (["\n".join(current)] if current else [])
+
+
+def parse(text: str) -> dict:
+    text = re.sub(r"\A---\n.*?\n---\n", "", text, flags=re.S)
+    post = {"title": None, "author": "Jesús Rubio", "date": None, "preamble": None, "body": []}
+    for block in blocks(text):
+        if block.startswith("# "):
+            post["title"] = block[2:].strip()
+        elif block.startswith("**") and post["date"] is None:
+            post["author"] = block.strip("*").removesuffix(" Jiménez")
+        elif block.startswith("\\vspace"):
+            continue
+        elif post["date"] is None:
+            post["date"] = block.strip("*")
+        elif block.startswith(">") and not post["body"]:
+            post["preamble"] = "\n".join(line[1:].strip() for line in block.split("\n"))
+        else:
+            post["body"].append(block)
+    return post
+
+
+def date_of(line: str) -> tuple[datetime.date, str]:
+    match = re.search(r"(\d{1,2}) (?:de )?(\w+)(?: de)? (\d{4})$", line)
+    for lang, months in MONTHS.items():
+        if match and match[2] in months:
+            return datetime.date(int(match[3]), months.index(match[2]) + 1, int(match[1])), lang
+    sys.exit(f"Error: cannot read the date in: {line}")
+
+
+def short_date(date: datetime.date, lang: str) -> str:
+    month = MONTHS[lang][date.month - 1]
+    return f"{date.day} de {month}" if lang == "es" else f"{date.day} {month}"
+
+
+def section(post: dict, date: datetime.date) -> list[str]:
+    out = [f'<section id="{date}" class="entry">', "", f"  <h3>{html.escape(post['title'])}</h3>", ""]
+    dateline = inline(post["date"]).split("\n")
+    dateline[0] = "<em>" + dateline[0]
+    dateline[-1] += "</em>"
+    if post["preamble"]:
+        preamble = ["<em>"] + ["  " + line for line in inline(post["preamble"]).split("\n")] + ["</em>"]
+        out += ["  " + line for line in paragraph(dateline) + [""] + paragraph(preamble, "post-meta")]
+    else:
+        out += ["  " + line for line in paragraph(dateline, "post-meta")]
+    for block in post["body"]:
+        if block.startswith("::: gallery"):
+            lines = gallery(block)
+        elif block.startswith("::: figure"):
+            lines = shared(block)
+        elif block.startswith("!["):
+            lines = figure(*images(block)[0])
+        else:
+            lines = paragraph(inline(block).split("\n"))
+        out += [""] + ["  " + line for line in lines]
+    return out + ["", "</section>"]
+
+
+def page(post: dict, path: Path, date: datetime.date, lang: str) -> str:
+    url = BASE + path.relative_to(BLOG).as_posix()
+    body = "\n".join(("      " + line).rstrip() for line in section(post, date))
+    return f"""<!doctype html>
+<html lang="{lang}">
+  <head>
+    <meta charset="utf-8" />
+    <title>{html.escape(post['title'])} | Posterior thoughts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="author" content="{post['author']}" />
+    <link rel="canonical" href="{url}" />
+    <link rel="stylesheet" href="../../style/style.css" />
+    <link rel="icon" type="image/png" href="../../style/favicon.png" />
+    <link rel="alternate" type="application/rss+xml" title="Posterior thoughts" href="{BASE}feed/feed.xml" />
+  </head>
+  <body>
+
+    <!-- banner + profile + nav -->
+    <div class="header-container" data-nosnippet>
+      <div class="banner"></div>
+
+      <div class="profile-row container">
+        <img src="../../style/profile.jpg" alt="Jesús Rubio" class="profile-pic" />
+        <div class="profile-text">
+          <h1>Posterior thoughts</h1>
+          <p>
+            Dr Jesús Rubio's blog.
+            Understanding is the work; creating is the joy.
+          </p>
+        </div>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="../../index.html">Recent</a></li>
+          <li><a href="../../archive.html">Archive</a></li>
+          <li><a href="https://www.rubiojimenez.com/">Website</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <!-- main content -->
+    <main class="container">
+{body}
+    </main>
+
+    <!-- footer -->
+    <div class="footer-wrap" data-nosnippet>
+      <footer>
+        &copy; Jesús Rubio
+        &middot;&nbsp;<a href="mailto:jesus@rubiojimenez.com">Email</a>
+        &nbsp;&middot;&nbsp;<a href="https://arxiv.org/a/rubiojimenez_j_1">arXiv</a>
+        &nbsp;&middot;&nbsp;<a href="https://github.com/rubiojimenez">GitHub</a>
+        &nbsp;&middot;&nbsp;<a href="{BASE}feed/">RSS</a>
+      </footer>
+    </div>
+
+  </body>
+</html>
+"""
+
+
+# Index
+
+def update_index(post: dict, path: Path, date: datetime.date, lang: str) -> None:
+    """Add the post to its year in index.html, or in archive.html if the year was archived."""
+    index, archive = BLOG / "index.html", BLOG / "archive.html"
+    section = f'<section id="y{date.year}"'
+    target = archive if section not in index.read_text(encoding="utf-8") and \
+        section in archive.read_text(encoding="utf-8") else index
+    text = target.read_text(encoding="utf-8")
+    href = path.relative_to(BLOG).as_posix()
+    entry = (f'        <li>\n          <a href="{href}">{html.escape(post["title"])}</a>'
+             f' <em>({short_date(date, lang)})</em>\n        </li>\n')
+
+    if section not in text:
+        new = (f'    {section} class="entry archive">\n      <h3>{date.year}</h3>\n\n'
+               f'      <ul>\n      </ul>\n    </section>\n\n    <hr class="section-divider">\n\n')
+        first = text.index("    <section")
+        text = text[:first] + new + text[first:]
+
+    year = re.search(rf'({section}.*?<ul>\n)(.*?)(      </ul>)', text, re.S)
+    entries = [e for e in re.findall(r" *<li>\n.*?</li>\n", year[2], re.S) if f'"{href}"' not in e]
+    entries = sorted(entries + [entry], key=lambda e: re.search(r'href="([^"]*)"', e)[1], reverse=True)
+    text = text[:year.start(2)] + "\n".join(entries) + text[year.end(2):]
+    target.write_text(text, encoding="utf-8")
+
+
+# Feed
+
+def feed_widths(content: str) -> str:
+    """Give each image its width on the web page, as data-w."""
+    def gallery_widths(m):
+        width = (CONTENT_WIDTH - 15 * 2) // 3 if "post-gallery--3" in m[1] else FIGURE_WIDTH
+        return m[0].replace("<img ", f'<img data-w="{width}" ')
+    content = re.sub(r'<div class="(post-gallery[^"]*)">.*?</div>', gallery_widths, content, flags=re.S)
+
+    def figure_widths(m):
+        if "data-w=" in m[0]:
+            return m[0]
+        flex = re.findall(r'style="flex: (\d+)', m[0])
+        if flex:
+            widths = iter(flex)
+            return re.sub(r"<img ", lambda _: f'<img data-w="{next(widths)}" ', m[0])
+        width = re.search(r"--figure-maxw: (\d+)px", m[1])
+        width = CONTENT_WIDTH if "--wide" in m[1] else int(width[1]) if width else FIGURE_WIDTH
+        return m[0].replace("<img ", f'<img data-w="{width}" ')
+    return re.sub(r"<figure([^>]*)>.*?</figure>", figure_widths, content, flags=re.S)
+
+
+def feed_content(text: str, url: str) -> str:
+    content = re.search(r"<section[^>]*>(.*)</section>", text, re.S)[1]
+    content = re.sub(r"\s*<h3>.*?</h3>", "", content, count=1, flags=re.S)
+    content = feed_widths(content)
+    content = re.sub(r'\s(?:style|class|target|rel)="[^"]*"', "", content)
+    content = re.sub(r'(src|href)="([^"]*)"',
+                     lambda m: f'{m[1]}="{m[2] if re.match(r"[a-z]+:|#", m[2]) else urljoin(url, quote(html.unescape(m[2])))}"',
+                     content)
+    content = re.sub(r'<img data-w="(\d+)" ', r'<img width="\1" style="width: \1px; max-width: 100%; height: auto;" ', content)
+    content = content.replace("<figure>", '<figure style="margin: 25px 0 15px; text-align: center;">')
+    content = content.replace("<figcaption>", '<figcaption style="margin-top: 5px; color: #4f5853;">')
+    return "\n".join(line.strip() for line in content.strip().splitlines() if line.strip())
+
+
+def update_feed() -> None:
+    items = []
+    for path in BLOG.glob("[0-9][0-9][0-9][0-9]/[0-9][0-9]-[0-9][0-9]/*.html"):
+        text = path.read_text(encoding="utf-8")
+        title = re.search(r"<title>(.*?) \| Posterior thoughts</title>", text)[1]
+        date = datetime.datetime(int(path.parent.parent.name), int(path.parent.name[:2]),
+                                 int(path.parent.name[3:]), 12, tzinfo=datetime.timezone.utc)
+        url = BASE + quote(path.relative_to(BLOG).as_posix())
+        items.append((date, title, url, feed_content(text, url)))
+
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" '
+           'xmlns:content="http://purl.org/rss/1.0/modules/content/">',
+           "  <channel>",
+           "    <title>Posterior thoughts</title>",
+           f"    <link>{BASE}</link>",
+           "    <description>Personal blog by theoretical physicist Jesús Rubio. "
+           "A space for science, writing, and everything in between.</description>",
+           "    <language>en</language>",
+           f'    <atom:link href="{BASE}feed/feed.xml" rel="self" type="application/rss+xml" />',
+           ""]
+    for date, title, url, content in sorted(items, reverse=True):
+        out += ["    <item>",
+                f"      <title>{title}</title>",
+                f"      <link>{url}</link>",
+                f"      <guid>{url}</guid>",
+                f"      <pubDate>{email.utils.format_datetime(date)}</pubDate>",
+                f"      <content:encoded><![CDATA[{content}]]></content:encoded>",
+                "    </item>",
+                ""]
+    out += ["  </channel>", "</rss>", ""]
+    (BLOG / "feed" / "feed.xml").write_text("\n".join(out), encoding="utf-8")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(prog="buildpost", description="Build a blog post from Markdown.")
+    parser.add_argument("source", type=Path, help="Markdown file of the post.")
+    args = parser.parse_args()
+
+    source = args.source.resolve()
+    if not source.is_file() or source.suffix != ".md":
+        sys.exit(f"Error: Markdown file not found: {args.source}")
+
+    post = parse(source.read_text(encoding="utf-8"))
+    if not post["title"] or not post["date"]:
+        sys.exit("Error: the post needs a '# Title' and a '*Place, date*' line")
+
+    date, lang = date_of(post["date"])
+    expected = BLOG / str(date.year) / f"{date:%m-%d}"
+    if source.parent != expected:
+        sys.exit(f"Error: a post dated {date} must live in {expected.relative_to(BLOG)}/")
+
+    target = source.with_suffix(".html")
+    target.write_text(page(post, target, date, lang), encoding="utf-8")
+    update_index(post, target, date, lang)
+    update_feed()
+    print(f"Built {target.relative_to(BLOG)}")
+
+
+if __name__ == "__main__":
+    main()
