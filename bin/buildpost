@@ -280,7 +280,8 @@ def update_index(post: dict, path: Path, date: datetime.date, lang: str) -> None
         lines.append(f'<span class="entry-summary">{inline(post["summary"])}</span>')
     kind = f'{html.escape(post["kind"])} &middot; ' if post["kind"] else ""
     lines.append(f'<span class="entry-meta">{kind}{html.escape(place)}, {short_date(date, lang)}</span>')
-    entry = "        <li>\n" + "".join(f"          {line}\n" for line in lines) + "        </li>\n"
+    opening = f'<li lang="{lang}">' if lang != "en" else "<li>"
+    entry = f"        {opening}\n" + "".join(f"          {line}\n" for line in lines) + "        </li>\n"
 
     if marker not in text:
         new = (f'    {marker} class="entry archive">\n      <h3>{date.year}</h3>\n\n'
@@ -289,7 +290,7 @@ def update_index(post: dict, path: Path, date: datetime.date, lang: str) -> None
         text = text[:first] + new + text[first:]
 
     year = re.search(rf'({marker}.*?<ul>\n)(.*?)(      </ul>)', text, re.S)
-    entries = [e for e in re.findall(r" *<li>\n.*?</li>\n", year[2], re.S) if f'"{href}"' not in e]
+    entries = [e for e in re.findall(r" *<li[^>]*>\n.*?</li>\n", year[2], re.S) if f'"{href}"' not in e]
     entries = sorted(entries + [entry], key=lambda e: re.search(r'href="([^"]*)"', e)[1], reverse=True)
     text = text[:year.start(2)] + "\n".join(entries) + text[year.end(2):]
     target.write_text(text, encoding="utf-8")
