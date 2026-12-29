@@ -2,6 +2,7 @@
 geometry: margin=3cm
 mainfont: Libertinus Serif
 fontsize: 12pt
+summary: "Why this place exists: Myspace, a Ship of Theseus, and Jaynes."
 ---
 
 # A personal space to think
@@ -12,7 +13,9 @@ fontsize: 12pt
 
 \vspace{0.7em}
 
-The repository for my website started in 2020, although it was not until the end of 2021 that it became a proper site.
+The repository for
+[my website](https://www.rubiojimenez.com/)
+started in 2020, although it was not until the end of 2021 that it became a proper site.
 Having spent most of my career in the UK so far, I suppose I was introduced fairly early to the need to cultivate a so-called personal brand.
 My publication profiles and the various academic webpages and social media accounts I have maintained over the years have already served that purpose, but I have generally found most of them more time-consuming than engaging.
 
@@ -24,7 +27,7 @@ I like it this way.
 
 My website has undergone several changes over the years.
 The largest overhaul took place during the summer of 2025, a period of transition in my life.
-That change transformed the clean, old-fashioned template I originally purchased into a mobile-friendly site created from scratch, with some help from ChatGPT on the code needed to realise the design I had in mind.
+That change transformed the clean, old-fashioned template I originally purchased into a mobile-friendly site created from scratch, with some help from large language models on the code needed to realise the design I had in mind.
 The end result inevitably retained traces of my millennial inheritance and the days of Myspace.
 
 Yet, despite all these changes, the core principles I wrote down in the first versions have remained fairly constant across iterations.
