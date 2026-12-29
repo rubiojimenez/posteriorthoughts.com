@@ -7,6 +7,8 @@
 -- of two or three captioned images, and images sharing a caption sit
 -- side by side.
 
+local DEFAULT_WIDTH = "350px"
+
 local function raw(text)
   return pandoc.RawInline("latex", text)
 end
@@ -60,7 +62,7 @@ local function shared(div)
   end
   local out = { raw("\\begin{center}") }
   for i, image in ipairs(images) do
-    local px = tonumber((image.attributes.width or "350px"):match("%d+"))
+    local px = tonumber((image.attributes.width or DEFAULT_WIDTH):match("%d+"))
     out[#out + 1] = include(image, string.format("%.2fin", px / 96))
     if i < #images then out[#out + 1] = raw("\\hspace{0.1in}") end
   end
@@ -71,7 +73,7 @@ end
 
 function Image(image)
   if FORMAT:match("latex") and not image.attributes.width and not image.classes:includes("wide") then
-    image.attributes.width = "350px"
+    image.attributes.width = DEFAULT_WIDTH
     return image
   end
 end
