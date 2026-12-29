@@ -31,7 +31,7 @@ My PhD fell under one of its original hubs, although I was funded by the South E
 <p>
 For a place in the second quantum revolution, and for supporting my final formative years, I remain very grateful to both Sussex and SEPnet.
 For someone like me, the first in my (working-class) family at every stage of my journey, becoming a Doctor of Philosophy was transformative in a way that is not easy to convey.
-Beyond its immediate professional use, a doctorate is nowadays a powerful tool to build and protect a place in the world of ideas when there is no other way in&mdash;a world I discovered one book at a time and have long valued more for its substance than for its appearances.
+Beyond its immediate professional use, a doctorate is nowadays a powerful tool to build and protect a place in the world of ideas when there is no other way in—a world I discovered one book at a time and have long valued more for its substance than for its appearances.
 (Suffice it to say that, in the past, using my title sped up admin with UK estate agents, for all the wrong reasons.)
 </p>
 <p>
@@ -71,7 +71,7 @@ I devoured it in the weeks before my <em>Selectividad</em> exams, roughly the Sp
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
 <div>
-<img width="252" style="width: 252px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/sand-reckoner-cover.jpg" alt="Spanish edition of The Sand-Reckoner, El contador de arena" />
+<img width="253" style="width: 253px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/sand-reckoner-cover.jpg" alt="Spanish edition of The Sand-Reckoner, El contador de arena" />
 <img width="217" style="width: 217px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-26/sand-reckoner-dedication.jpg" alt="Its handwritten dedication; the signature is blurred." />
 </div>
 <figcaption style="margin-top: 5px; color: #4f5853;">My copy of <em>The Sand-Reckoner</em>, in Spanish. Dedication: ‘I hope you enjoy it… and that it deepens your desire to know. P.S.: It has been a pleasure to have you as a pupil!’</figcaption>
@@ -84,7 +84,7 @@ Deep down, I suppose I still carry the spirit of what the Spanish Baccalaureate 
 </p>
 <p>
 My path here was not without its stories, however.
-In keeping with the by-now infamous millennial timeline, the pandemic struck just as my research career was taking off&mdash;a wonderful sequel to the 2008 financial crisis that greeted my generation as we entered university and, in Spain at least, sent many of us on an ‘adventure abroad’.
+In keeping with the by-now infamous millennial timeline, the pandemic struck just as my research career was taking off—a wonderful sequel to the 2008 financial crisis that greeted my generation as we entered university and, in Spain at least, sent many of us on an ‘adventure abroad’.
 The sequence, together with other plot twists that not even Alonso Quijano would have dared to invent, has offered more than a few occasions to recall Archimedes and his circles.
 </p>
 <p>
@@ -119,7 +119,9 @@ For my part, I shall now return to my Bayesian protocols, which have so far rema
       <link>https://www.posteriorthoughts.com/2026/12-21/un-94-no-era-suficiente.html</link>
       <guid>https://www.posteriorthoughts.com/2026/12-21/un-94-no-era-suficiente.html</guid>
       <pubDate>Mon, 21 Dec 2026 12:00:00 +0000</pubDate>
-      <content:encoded><![CDATA[<p><em>Exeter, 21 de diciembre de 2026</em></p>
+      <content:encoded><![CDATA[<p>
+<em>Exeter, 21 de diciembre de 2026</em>
+</p>
 <p>
 <em>
 This is a short story inspired by the solar eclipse of 12 August 2026, which was visible from certain parts of Spain.
@@ -326,7 +328,7 @@ Yet, even in the age of agents and whatnot, I still indulge myself with Texmaker
 Collaborative projects end up on Overleaf now, though I still work locally whenever my colleagues have the patience for it.
 </p>
 <p>
-For all that I use&mdash;and create&mdash;fairly advanced tools at work, I have been teased by loved ones for being behind the times because I keep social media at arm’s length.
+For all that I use—and create—fairly advanced tools at work, I have been teased by loved ones for being behind the times because I keep social media at arm’s length.
 It is true that my engagement with such things peaked with Messenger, Tuenti, and early Facebook, and I did continue using Skype until the very end.
 This is not too surprising, as Skype saw me through my PhD interview in 2015 and, despite its inexplicable downfall, was still quite prominent during the pandemic.
 (You will always be dearly missed in this age of Zoom and Teams.)
@@ -353,11 +355,8 @@ But, in the end, for clear thinking, nothing replaces pen and paper, much as I e
 And on days when I have had quite enough, which happens more often as I grow older, I take out my typewriter and leave the world to its own devices.
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-20/2026-12-typewriter.jpg" alt="Japanese typewriter">
-<figcaption style="margin-top: 5px; color: #4f5853;">
-My Japanese typewriter, acquired in 2017.
-If I like you sufficiently and have your address, you may well receive a letter typed on it.
-</figcaption>
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/12-20/2026-12-typewriter.jpg" alt="Japanese typewriter" />
+<figcaption style="margin-top: 5px; color: #4f5853;">My Japanese typewriter, acquired in 2017. If I like you sufficiently and have your address, you may well receive a letter typed on it.</figcaption>
 </figure>]]></content:encoded>
     </item>
 
@@ -395,7 +394,7 @@ The subspace-optimal estimator-measurement pair is the projection of the global 
 You never have to construct the global optimum to find its projection.
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/08-24/2026-08-projection-framework.png" alt="Projection framework">
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/08-24/2026-08-projection-framework.png" alt="Projection framework" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Projecting onto a tractable subspace.</figcaption>
 </figure>
 <p>
@@ -423,7 +422,7 @@ Torrejón, meanwhile, was mostly where I slept, much as the dormitory town it wa
 <p>
 Today, it saddens me to see Madrid gradually following the path taken by other European cities, becoming less a living city than something between a museum and a theme park.
 The visitors riding those omnipresent tourist buses certainly seem uninterested in its soul, while the people who gave it life can barely afford to live within the M-30.
-I have also noticed a certain deterioration in everyday civility since the pandemic, although I suspect that the ingrained culture of ‘please’, ‘thank you’, and ‘sorry’ in the country where I live&mdash;as long as one is not in London or almost anywhere near it&mdash;might have shaped my own expectations more than I am willing to admit.
+I have also noticed a certain deterioration in everyday civility since the pandemic, although I suspect that the ingrained culture of ‘please’, ‘thank you’, and ‘sorry’ in the country where I live—as long as one is not in London or almost anywhere near it—might have shaped my own expectations more than I am willing to admit.
 </p>
 <p>
 Yet, I find myself returning to Madrid at least once a year, almost as a date with myself, a kind of stress test of who I am today versus who I was then and who I may become tomorrow.
@@ -438,7 +437,9 @@ The first is inspiration.
 There is something about wandering through the city without any particular destination, sitting in familiar cafés, revisiting old corners, or meeting friends after months or years apart that never quite loses its effect.
 Madrid has always invited reflection simply by existing, regardless of the stage of life one happens to be in.
 </p>
-<p>The second is books.</p>
+<p>
+The second is books.
+</p>
 <p>
 Madrid remains, to this day, a remarkable cultural centre.
 Books appear almost everywhere: extracts displayed inside Metro carriages, second-hand stalls scattered across the streets, independent bookshops, and perhaps most emblematic of all, the historic Cuesta de Moyano.
@@ -459,12 +460,12 @@ For all its imperfections, Madrid remains a place whose greatest strength lies i
 Everyone’s story is welcome.
 There is always room for one more conversation, one more coffee, one more unexpected encounter.
 </p>
-<p>Until the next time.</p>
+<p>
+Until the next time.
+</p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/07-18/2026-07-madrid-sunset.jpg" alt="Madrid sunset">
-<figcaption style="margin-top: 5px; color: #4f5853;">
-Sunset over Avenida de América, taken while walking with my good friend Héctor.
-</figcaption>
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/07-18/2026-07-madrid-sunset.jpg" alt="Madrid sunset" />
+<figcaption style="margin-top: 5px; color: #4f5853;">Sunset over Avenida de América, taken while walking with my good friend Héctor.</figcaption>
 </figure>]]></content:encoded>
     </item>
 
@@ -503,7 +504,7 @@ For example, while I spent much of my formative years drawn to mathematics, phil
 Time and information are two notions that have never ceased to fascinate me.
 </p>
 <p>
-As I progressed through my PhD&mdash;those wonderful days at Sussex&mdash;and began to appreciate how powerful it is to view probability theory as an extension of logical reasoning, it gradually became clear to me that it provides perhaps the most effective framework available for connecting physical theories with experiments.
+As I progressed through my PhD—those wonderful days at Sussex—and began to appreciate how powerful it is to view probability theory as an extension of logical reasoning, it gradually became clear to me that it provides perhaps the most effective framework available for connecting physical theories with experiments.
 This, combined with a strong inclination towards logical consistency, made it difficult to avoid the conclusion that progress in understanding often emerges simply from identifying inconsistencies and resolving them.
 </p>
 <p>
@@ -513,7 +514,7 @@ In retrospect, this path has irreversibly changed the way I do physics.
 </p>
 <p>
 At the same time, I do not see science as a purely abstract pursuit.
-While it is perhaps neither fashionable nor strategic these days to present oneself as a thinker&mdash;heaven forbid motivations other than practicality, even when my work happens to be highly practical due to its applications in quantum technologies&mdash;I aim for research that identifies principles and brings clarity, while translating both into useful methodology.
+While it is perhaps neither fashionable nor strategic these days to present oneself as a thinker—heaven forbid motivations other than practicality, even when my work happens to be highly practical due to its applications in quantum technologies—I aim for research that identifies principles and brings clarity, while translating both into useful methodology.
 I regard this as a key societal contribution of theoretical work.
 </p>
 <p>
@@ -526,11 +527,11 @@ In that sense, the photographs below, taken in Exeter last month, seem a fitting
 </p>
 <div>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/05-29/2026-04-exeter-night.jpg" alt="Exeter night">
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/05-29/2026-04-exeter-night.jpg" alt="Exeter night" />
 <figcaption style="margin-top: 5px; color: #4f5853;">The clarity of silence.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/05-29/2026-04-exeter-dawn.jpg" alt="Exeter dawn">
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2026/05-29/2026-04-exeter-dawn.jpg" alt="Exeter dawn" />
 <figcaption style="margin-top: 5px; color: #4f5853;">The shape of the horizon.</figcaption>
 </figure>
 </div>]]></content:encoded>
@@ -542,7 +543,7 @@ In that sense, the photographs below, taken in Exeter last month, seem a fitting
       <guid>https://www.posteriorthoughts.com/2025/12-31/metrology-in-the-international-year-of-quantum-science-and-technology.html</guid>
       <pubDate>Wed, 31 Dec 2025 12:00:00 +0000</pubDate>
       <content:encoded><![CDATA[<p>
-<em>Torrej&oacute;n de Ardoz, 31 December 2025</em>
+<em>Torrejón de Ardoz, 31 December 2025</em>
 </p>
 <p>
 On this last day of the International Year of Quantum Science and Technology, it seems fitting to highlight a recent manuscript,
@@ -550,7 +551,7 @@ On this last day of the International Year of Quantum Science and Technology, it
 addressing a fundamental but unresolved question in quantum estimation theory: <em>how measurement incompatibility limits achievable precision in Bayesian multiparameter settings</em>.
 </p>
 <p>
-In this work, with Francesco Albarelli and Dominic Branford&mdash;both excellent collaborators, as always&mdash;we develop a comprehensive and self-contained formulation that sets a solid foundation for organising research in this field, and use it to operationally quantify the impact of measurement incompatibility.
+In this work, with Francesco Albarelli and Dominic Branford—both excellent collaborators, as always—we develop a comprehensive and self-contained formulation that sets a solid foundation for organising research in this field, and use it to operationally quantify the impact of measurement incompatibility.
 </p>
 <p>
 Our main result shows that, even at the single-shot level, measurement incompatibility can increase the minimum quadratic loss by <strong>at most a factor of two</strong> relative to the idealised benchmark where individually optimal measurements are assumed compatible.
@@ -583,7 +584,7 @@ One can only hope that the next hundred years will continue to bring both concep
       <guid>https://www.posteriorthoughts.com/2025/12-30/an-anachronism-in-plain-sight.html</guid>
       <pubDate>Tue, 30 Dec 2025 12:00:00 +0000</pubDate>
       <content:encoded><![CDATA[<p>
-<em>Torrej&oacute;n de Ardoz, 30 December 2025</em>
+<em>Torrejón de Ardoz, 30 December 2025</em>
 </p>
 <p>
 Today I passed by the Palacio del Infantado, in Guadalajara.
@@ -591,10 +592,8 @@ Despite growing up relatively close to it, I had barely visited the city, though
 This region never disappoints, least of all its people.
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-30/2025-12-30-infantado.jpg" alt="Palace of El Infantado">
-<figcaption style="margin-top: 5px; color: #4f5853;">
-The Palace of El Infantado, Guadalajara.
-</figcaption>
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-30/2025-12-30-infantado.jpg" alt="Palace of El Infantado" />
+<figcaption style="margin-top: 5px; color: #4f5853;">The Palace of El Infantado, Guadalajara.</figcaption>
 </figure>
 <p>
 Philip II of Spain, El Prudente, married Elisabeth of Valois here.
@@ -611,7 +610,7 @@ The palace still stands in a world that now has little to do with it and rarely 
       <guid>https://www.posteriorthoughts.com/2025/12-23/after-the-winter-solstice.html</guid>
       <pubDate>Tue, 23 Dec 2025 12:00:00 +0000</pubDate>
       <content:encoded><![CDATA[<p>
-<em>Torrej&oacute;n de Ardoz, 23 December 2025</em>
+<em>Torrejón de Ardoz, 23 December 2025</em>
 </p>
 <p>
 After the winter solstice, light that seemed gone begins its return.
@@ -624,10 +623,8 @@ It only dims and rests.
 Each day it rises again, reclaiming the sky.
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-23/2025-12-22-manor-park.jpg" alt="Manor Park Village">
-<figcaption style="margin-top: 5px; color: #4f5853;">
-Manor Park Village at sunset.
-</figcaption>
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-23/2025-12-22-manor-park.jpg" alt="Manor Park Village" />
+<figcaption style="margin-top: 5px; color: #4f5853;">Manor Park Village at sunset.</figcaption>
 </figure>]]></content:encoded>
     </item>
 
@@ -655,10 +652,8 @@ We show that carrying out this construction amounts, in practice, to identifying
 This unifies a wide range of practically relevant estimation problems, e.g., rate estimation, thermometry, scale and coherence estimation, well beyond standard phase estimation, which follows a different logic.
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="770" style="width: 770px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-21/2025-10-qst-flowchart.jpg" alt="Flowchart of the symmetry- and geometry-informed construction of loss functions">
-<figcaption style="margin-top: 5px; color: #4f5853;">
-Symmetry- and geometry-informed construction of loss functions.
-</figcaption>
+<img width="770" style="width: 770px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/12-21/2025-10-qst-flowchart.jpg" alt="Flowchart of the symmetry- and geometry-informed construction of loss functions" />
+<figcaption style="margin-top: 5px; color: #4f5853;">Symmetry- and geometry-informed construction of loss functions.</figcaption>
 </figure>
 <p>
 Once the optimality criterion is fixed in this way, <strong>symmetry-informed adaptive quantum sensing algorithms</strong> follow naturally, providing globally optimal estimators and measurement strategies under finite data and realistic experimental constraints.
@@ -674,10 +669,8 @@ Once the optimality criterion is fixed in this way, <strong>symmetry-informed ad
 <em>Guildford, 6 November 2025</em>
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/11-06/2025-10-shrewsbury.jpg" alt="Shrewsbury">
-<figcaption style="margin-top: 5px; color: #4f5853;">
-Where the hills meet the fading sun, near Shrewsbury, October 2025.
-</figcaption>
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/11-06/2025-10-shrewsbury.jpg" alt="Shrewsbury" />
+<figcaption style="margin-top: 5px; color: #4f5853;">Where the hills meet the fading sun, near Shrewsbury, October 2025.</figcaption>
 </figure>]]></content:encoded>
     </item>
 
@@ -691,39 +684,39 @@ Where the hills meet the fading sun, near Shrewsbury, October 2025.
 </p>
 <div>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2025-08-surrey-uni.jpg" alt="Surrey campus">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2025-08-surrey-uni.jpg" alt="Surrey campus" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Summer at the University of Surrey, August 2025.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2025-07-pisa-tower-night.jpg" alt="Pisa tower">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2025-07-pisa-tower-night.jpg" alt="Pisa tower" />
 <figcaption style="margin-top: 5px; color: #4f5853;">The Leaning Tower of Pisa glowing against the night sky, July 2025.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2024-02-les-diablerets.jpg" alt="Les Diablerets">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2024-02-les-diablerets.jpg" alt="Les Diablerets" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Swiss white gold over Les Diablerets, February 2024.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-08-stonehenge.jpg" alt="Stonehenge">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-08-stonehenge.jpg" alt="Stonehenge" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Digging up the past at Stonehenge, August 2023.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-08-cambridge.jpg" alt="Cambridge">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-08-cambridge.jpg" alt="Cambridge" />
 <figcaption style="margin-top: 5px; color: #4f5853;">A sunny day in Cambridge,<br> August 2023.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-07-milan.jpg" alt="Milan">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-07-milan.jpg" alt="Milan" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Drawing on Milan’s strength, July 2023.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-03-guildford.jpg" alt="Guildford">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-03-guildford.jpg" alt="Guildford" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Dawn light over Guildford rooftops, March 2023.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-01-exeter-uni.jpg" alt="Exeter campus">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2023-01-exeter-uni.jpg" alt="Exeter campus" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Looking over the University of Exeter, January 2023.</figcaption>
 </figure>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2022-10-exeter.jpg" alt="Exeter">
+<img width="246" style="width: 246px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/10-08/2022-10-exeter.jpg" alt="Exeter" />
 <figcaption style="margin-top: 5px; color: #4f5853;">Sunset over Exeter High Street, October 2022.</figcaption>
 </figure>
 </div>]]></content:encoded>
@@ -742,7 +735,7 @@ I have spent a wonderful few days in Pisa giving a talk and discussing quantum e
 Fantastic science and a city with a Mediterranean vibe that felt just like home.
 </p>
 <figure style="margin: 25px 0 15px; text-align: center;">
-<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/07-27/2025-07-pisa-tower.jpg" alt="Tower of Pisa">
+<img width="350" style="width: 350px; max-width: 100%; height: auto;" src="https://www.posteriorthoughts.com/2025/07-27/2025-07-pisa-tower.jpg" alt="Tower of Pisa" />
 <figcaption style="margin-top: 5px; color: #4f5853;">The Leaning Tower of Pisa.</figcaption>
 </figure>]]></content:encoded>
     </item>
@@ -752,7 +745,9 @@ Fantastic science and a city with a Mediterranean vibe that felt just like home.
       <link>https://www.posteriorthoughts.com/2025/02-21/on-with-global-sensing.html</link>
       <guid>https://www.posteriorthoughts.com/2025/02-21/on-with-global-sensing.html</guid>
       <pubDate>Fri, 21 Feb 2025 12:00:00 +0000</pubDate>
-      <content:encoded><![CDATA[<p><em>Virginia Water, 21 February 2025</em></p>
+      <content:encoded><![CDATA[<p>
+<em>Virginia Water, 21 February 2025</em>
+</p>
 <p>
 Today, my colleagues and I have released a new preprint on the foundations of quantum sensing, one of the three pillars of quantum technologies:
 <a href="https://doi.org/10.48550/arXiv.2502.14817">arXiv:2502.14817</a>.
@@ -780,7 +775,9 @@ These results have been made possible by an international collaboration across f
       <link>https://www.posteriorthoughts.com/2009/11-24/quince-a%C3%B1os-de-pasi%C3%B3n-por-la-astronom%C3%ADa.html</link>
       <guid>https://www.posteriorthoughts.com/2009/11-24/quince-a%C3%B1os-de-pasi%C3%B3n-por-la-astronom%C3%ADa.html</guid>
       <pubDate>Tue, 24 Nov 2009 12:00:00 +0000</pubDate>
-      <content:encoded><![CDATA[<p><em>Madrid, 24 de noviembre de 2009</em></p>
+      <content:encoded><![CDATA[<p>
+<em>Madrid, 24 de noviembre de 2009</em>
+</p>
 <p>
 <em>
 The following piece, written in Spanish, was published in Tribuna Complutense
