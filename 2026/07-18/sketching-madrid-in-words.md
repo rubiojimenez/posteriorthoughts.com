@@ -41,7 +41,7 @@ It is difficult not to feel that these places sustain an ongoing conversation ex
 
 That conversation has shaped my own life more than I could possibly describe in a blog post.
 Coming from a less than ideal starting point, books gradually opened worlds that eventually led me towards many of the ideas and worldviews that continue to occupy my thoughts today.
-It is an invitation permanently open to everyone, especially in an age when humanity’s written heritage is more accessible than ever before, although one that few people seem to accept.
+It is an invitation permanently open to everyone, especially in an age when humanity’s written heritage is more accessible than ever before, although perhaps one we collectively make too little of.
 
 Perhaps it was therefore particularly fitting that during this trip I finished reading *El infinito en un junco*, Irene Vallejo’s wonderful journey through the history of books and the written word, and, admittedly, a partial source of inspiration for this post.
 I cannot think of a more appropriate place in which to have turned its final page.
